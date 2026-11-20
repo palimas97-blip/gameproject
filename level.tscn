@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://pqlal5tox032"]
+
+[ext_resource type="PackedScene" uid="uid://3obhkhnhvnrk" path="res://gameproject/frog.tscn" id="1_ykwbx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8remp"]
+size = Vector2(1103, 43.5)
+
+[node name="Level" type="Node2D" unique_id=2068462798]
+
+[node name="Frog" parent="." unique_id=2110365311 instance=ExtResource("1_ykwbx")]
+position = Vector2(256, 141)
+
+[node name="Ground" type="StaticBody2D" parent="." unique_id=445493812]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground" unique_id=1268617550]
+position = Vector2(592.5, 446.25)
+shape = SubResource("RectangleShape2D_8remp")
