@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://pqlal5tox032"]
 
 [ext_resource type="PackedScene" uid="uid://3obhkhnhvnrk" path="res://gameproject/frog.tscn" id="1_ykwbx"]
+[ext_resource type="PackedScene" uid="uid://dyjs0o4dilvfq" path="res://gameproject/flower.tscn" id="2_dwg2f"]
+[ext_resource type="Script" uid="uid://dgq7ddm117tw6" path="res://gameproject/flower.gd" id="3_f2rtl"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8remp"]
 size = Vector2(1102.875, 42.5)
@@ -55,3 +57,9 @@ position = Vector2(41.87156, 425)
 scale = Vector2(0.17431155, 0.9772729)
 color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
+
+[node name="Flower" parent="." unique_id=258122030 instance=ExtResource("2_dwg2f")]
+position = Vector2(330, 289)
+script = ExtResource("3_f2rtl")
+
+[connection signal="body_entered" from="Flower" to="Flower" method="_on_body_entered"]
