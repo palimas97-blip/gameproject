@@ -62,4 +62,9 @@ polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 
 position = Vector2(330, 289)
 script = ExtResource("3_f2rtl")
 
+[node name="Flower2" parent="." unique_id=243201150 instance=ExtResource("2_dwg2f")]
+position = Vector2(549, 218)
+script = ExtResource("3_f2rtl")
+
 [connection signal="body_entered" from="Flower" to="Flower" method="_on_body_entered"]
+[connection signal="body_entered" from="Flower2" to="Flower2" method="_on_body_entered"]

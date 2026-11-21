@@ -13,4 +13,6 @@ func _process(delta: float) -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.name == "Frog":
+		body.flowers_collected +=1
+		print("Flowers collected: ", body.flowers_collected)
 		queue_free()
