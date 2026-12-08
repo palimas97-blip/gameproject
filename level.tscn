@@ -3,8 +3,10 @@
 [ext_resource type="PackedScene" uid="uid://3obhkhnhvnrk" path="res://gameproject/frog.tscn" id="1_ykwbx"]
 [ext_resource type="PackedScene" uid="uid://dyjs0o4dilvfq" path="res://gameproject/flower.tscn" id="2_dwg2f"]
 [ext_resource type="PackedScene" uid="uid://cgqtpv8ocetxk" path="res://gameproject/spikes.tscn" id="2_y320e"]
-[ext_resource type="Script" uid="uid://dgq7ddm117tw6" path="res://gameproject/flower.gd" id="3_f2rtl"]
+[ext_resource type="PackedScene" uid="uid://bv1spoljqru6a" path="res://gameproject/mirror.tscn" id="3_n0xv1"]
 [ext_resource type="PackedScene" uid="uid://x0g2gqnrebmp" path="res://gameproject/fly.tscn" id="4_f2rtl"]
+[ext_resource type="Script" uid="uid://p085winyr062" path="res://gameproject/mirror.gd" id="4_k4843"]
+[ext_resource type="Script" uid="uid://d206sl26d6ywq" path="res://gameproject/potion.gd" id="6_voddy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8remp"]
 size = Vector2(1102.875, 42.5)
@@ -79,16 +81,25 @@ polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 
 position = Vector2(374, 425)
 scale = Vector2(20, 20)
 
-[node name="Potion" parent="." unique_id=258122030 instance=ExtResource("2_dwg2f")]
-position = Vector2(305, 295)
-script = ExtResource("3_f2rtl")
+[node name="Mirror" parent="." unique_id=258122030 instance=ExtResource("3_n0xv1")]
+position = Vector2(697, 336)
+scale = Vector2(0.7, 0.7)
+script = ExtResource("4_k4843")
+
+[node name="Potion" parent="." unique_id=1512046397 instance=ExtResource("2_dwg2f")]
+position = Vector2(256, 266)
+scale = Vector2(2, 2)
+script = ExtResource("6_voddy")
 
 [node name="Potion2" parent="." unique_id=243201150 instance=ExtResource("2_dwg2f")]
-position = Vector2(522, 224)
-script = ExtResource("3_f2rtl")
+position = Vector2(465, 200)
+scale = Vector2(2, 2)
+script = ExtResource("6_voddy")
 
 [node name="Fly" parent="." unique_id=214640583 instance=ExtResource("4_f2rtl")]
-position = Vector2(226, 334)
+position = Vector2(378, 189)
+scale = Vector2(2, 2)
 
+[connection signal="body_entered" from="Mirror" to="Mirror" method="_on_body_entered"]
 [connection signal="body_entered" from="Potion" to="Potion" method="_on_body_entered"]
 [connection signal="body_entered" from="Potion2" to="Potion2" method="_on_body_entered"]

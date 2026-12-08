@@ -4,7 +4,9 @@ extends CharacterBody2D
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
 
-var flowers_collected: int = 0
+var potions_collected: int = 0
+var flies_collected: int = 0
+var mirrors_collected: int = 0
 var damage_taken: int = 0
 
 func _physics_process(delta: float) -> void:

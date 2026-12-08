@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://bv1spoljqru6a"]
+
+[ext_resource type="Texture2D" uid="uid://b4r8w2u6o4n87" path="res://gameproject/assets/magicMirror.png" id="1_o1cap"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_qapge"]
+radius = 39.015656
+height = 189.95375
+
+[node name="Mirror" type="Area2D" unique_id=258122030]
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=1718156850]
+visible = false
+position = Vector2(10, 6)
+scale = Vector2(0.6, 0.694)
+color = Color(1, 0.6946586, 0.9964382, 1)
+polygon = PackedVector2Array(0, 0, 0, 34, 44, 34, 44, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=230083569]
+position = Vector2(136, -4)
+rotation = 0.34906584
+scale = Vector2(0.6, 0.6)
+shape = SubResource("CapsuleShape2D_qapge")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1380921832]
+position = Vector2(136.00002, -3)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("1_o1cap")
