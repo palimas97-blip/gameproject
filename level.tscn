@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://3obhkhnhvnrk" path="res://gameproject/frog.tscn" id="1_ykwbx"]
 [ext_resource type="PackedScene" uid="uid://dyjs0o4dilvfq" path="res://gameproject/flower.tscn" id="2_dwg2f"]
+[ext_resource type="PackedScene" uid="uid://cgqtpv8ocetxk" path="res://gameproject/spikes.tscn" id="2_y320e"]
 [ext_resource type="Script" uid="uid://dgq7ddm117tw6" path="res://gameproject/flower.gd" id="3_f2rtl"]
 [ext_resource type="PackedScene" uid="uid://x0g2gqnrebmp" path="res://gameproject/fly.tscn" id="4_f2rtl"]
 
@@ -59,6 +60,10 @@ scale = Vector2(0.17431155, 0.9772729)
 color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
 
+[node name="Spikes" parent="." unique_id=549624736 instance=ExtResource("2_y320e")]
+position = Vector2(374, 425)
+scale = Vector2(20, 20)
+
 [node name="Flower" parent="." unique_id=258122030 instance=ExtResource("2_dwg2f")]
 position = Vector2(330, 289)
 script = ExtResource("3_f2rtl")
@@ -68,7 +73,7 @@ position = Vector2(540, 218)
 script = ExtResource("3_f2rtl")
 
 [node name="Fly" parent="." unique_id=214640583 instance=ExtResource("4_f2rtl")]
-position = Vector2(269, 330)
+position = Vector2(226, 334)
 
 [connection signal="body_entered" from="Flower" to="Flower" method="_on_body_entered"]
 [connection signal="body_entered" from="Flower2" to="Flower2" method="_on_body_entered"]

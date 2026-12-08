@@ -2,16 +2,28 @@
 
 [ext_resource type="Script" uid="uid://dkhskq5qb37ms" path="res://gameproject/spikes.gd" id="1_hmpy1"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8remp"]
+size = Vector2(7, 1.75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nw0kh"]
+size = Vector2(5, 1)
+
 [node name="Spikes" type="Area2D" unique_id=549624736]
 script = ExtResource("1_hmpy1")
 
 [node name="Polygon2D" type="Polygon2D" parent="." unique_id=247862631]
-scale = Vector2(0.8, 1)
 color = Color(0.19614312, 0.19614306, 0.19614309, 1)
 polygon = PackedVector2Array(0, 0, 1, -1, 2, 0, 2, -1, 3, 0, 4, -1, 5, 0)
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1474827264]
-scale = Vector2(0.77734375, 0.77734375)
-polygon = PackedVector2Array(0, 0, 1, -1, 2, 0, 2, -1, 3, 0, 4, -1, 5, 0)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1815988204]
+position = Vector2(2.5, -0.875)
+shape = SubResource("RectangleShape2D_8remp")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=199802198]
+position = Vector2(17, -6)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=490678020]
+position = Vector2(-14.5, 5.5)
+shape = SubResource("RectangleShape2D_nw0kh")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
