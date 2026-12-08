@@ -9,6 +9,9 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8remp"]
 size = Vector2(1102.875, 42.5)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y320e"]
+size = Vector2(1102.875, 42.5)
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ykwbx"]
 size = Vector2(192, 43)
 
@@ -30,6 +33,18 @@ position = Vector2(592.4375, 448)
 shape = SubResource("RectangleShape2D_8remp")
 
 [node name="Polygon2D" type="Polygon2D" parent="Ground" unique_id=1349692708]
+position = Vector2(46, 425)
+color = Color(0.44789565, 0.25549483, 0.12561184, 1)
+polygon = PackedVector2Array(-5, 0, 5, 0, 1098, 0, 1098, 22, 1098, 44, -5, 44, -5, 21.272463)
+
+[node name="Ground2" type="StaticBody2D" parent="." unique_id=923047434]
+position = Vector2(1149, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground2" unique_id=18884687]
+position = Vector2(592.4375, 448)
+shape = SubResource("RectangleShape2D_y320e")
+
+[node name="Polygon2D" type="Polygon2D" parent="Ground2" unique_id=734294572]
 position = Vector2(46, 425)
 color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0, 5, 0, 1098, 0, 1098, 22, 1098, 44, -5, 44, -5, 21.272463)
