@@ -17,7 +17,7 @@ size = Vector2(192, 43)
 [node name="Level" type="Node2D" unique_id=2068462798]
 
 [node name="Frog" parent="." unique_id=2110365311 instance=ExtResource("1_ykwbx")]
-position = Vector2(256, 141)
+position = Vector2(-335, 237)
 
 [node name="Camera2D" type="Camera2D" parent="Frog" unique_id=334685732]
 position_smoothing_enabled = true
@@ -64,11 +64,11 @@ position = Vector2(330, 289)
 script = ExtResource("3_f2rtl")
 
 [node name="Flower2" parent="." unique_id=243201150 instance=ExtResource("2_dwg2f")]
-position = Vector2(549, 218)
+position = Vector2(540, 218)
 script = ExtResource("3_f2rtl")
 
 [node name="Fly" parent="." unique_id=214640583 instance=ExtResource("4_f2rtl")]
-position = Vector2(262, 306)
+position = Vector2(269, 330)
 
 [connection signal="body_entered" from="Flower" to="Flower" method="_on_body_entered"]
 [connection signal="body_entered" from="Flower2" to="Flower2" method="_on_body_entered"]
