@@ -12,4 +12,6 @@ func _process(delta: float) -> void:
 
 
 func _on_body_entered(body: Node2D) -> void:
-	pass # Replace with function body.
+	if body.name == "Frog":
+		body.damage_taken += 1;
+		print ("Damage taken: ", body.damage_taken)
