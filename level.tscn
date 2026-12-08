@@ -79,16 +79,16 @@ polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 
 position = Vector2(374, 425)
 scale = Vector2(20, 20)
 
-[node name="Flower" parent="." unique_id=258122030 instance=ExtResource("2_dwg2f")]
-position = Vector2(330, 289)
+[node name="Potion" parent="." unique_id=258122030 instance=ExtResource("2_dwg2f")]
+position = Vector2(305, 295)
 script = ExtResource("3_f2rtl")
 
-[node name="Flower2" parent="." unique_id=243201150 instance=ExtResource("2_dwg2f")]
-position = Vector2(540, 218)
+[node name="Potion2" parent="." unique_id=243201150 instance=ExtResource("2_dwg2f")]
+position = Vector2(522, 224)
 script = ExtResource("3_f2rtl")
 
 [node name="Fly" parent="." unique_id=214640583 instance=ExtResource("4_f2rtl")]
 position = Vector2(226, 334)
 
-[connection signal="body_entered" from="Flower" to="Flower" method="_on_body_entered"]
-[connection signal="body_entered" from="Flower2" to="Flower2" method="_on_body_entered"]
+[connection signal="body_entered" from="Potion" to="Potion" method="_on_body_entered"]
+[connection signal="body_entered" from="Potion2" to="Potion2" method="_on_body_entered"]

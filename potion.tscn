@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dvi44oonddfgr"]
+
+[ext_resource type="Texture2D" uid="uid://bkv10cr4b2df8" path="res://gameproject/assets/mortarPestle.png" id="1_dnkcu"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8remp"]
+radius = 83.349976
+
+[node name="Potion" type="Area2D" unique_id=258122030]
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=1718156850]
+visible = false
+position = Vector2(10, 6)
+scale = Vector2(0.6, 0.694)
+color = Color(1, 0.6946586, 0.9964382, 1)
+polygon = PackedVector2Array(0, 0, 0, 34, 44, 34, 44, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=230083569]
+position = Vector2(133, -2)
+scale = Vector2(0.6, 0.6)
+shape = SubResource("CircleShape2D_8remp")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1380921832]
+position = Vector2(135.99998, -2.9999998)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("1_dnkcu")
