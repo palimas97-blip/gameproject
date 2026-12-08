@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://3obhkhnhvnrk" path="res://gameproject/frog.tscn" id="1_ykwbx"]
 [ext_resource type="PackedScene" uid="uid://dyjs0o4dilvfq" path="res://gameproject/flower.tscn" id="2_dwg2f"]
 [ext_resource type="Script" uid="uid://dgq7ddm117tw6" path="res://gameproject/flower.gd" id="3_f2rtl"]
+[ext_resource type="PackedScene" uid="uid://x0g2gqnrebmp" path="res://gameproject/fly.tscn" id="4_f2rtl"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8remp"]
 size = Vector2(1102.875, 42.5)
@@ -65,6 +66,9 @@ script = ExtResource("3_f2rtl")
 [node name="Flower2" parent="." unique_id=243201150 instance=ExtResource("2_dwg2f")]
 position = Vector2(549, 218)
 script = ExtResource("3_f2rtl")
+
+[node name="Fly" parent="." unique_id=214640583 instance=ExtResource("4_f2rtl")]
+position = Vector2(262, 306)
 
 [connection signal="body_entered" from="Flower" to="Flower" method="_on_body_entered"]
 [connection signal="body_entered" from="Flower2" to="Flower2" method="_on_body_entered"]
