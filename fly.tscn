@@ -1,20 +1,27 @@
 [gd_scene format=3 uid="uid://x0g2gqnrebmp"]
 
 [ext_resource type="Script" uid="uid://rlkjh6a1sapr" path="res://gameproject/fly.gd" id="1_ug1e7"]
+[ext_resource type="Texture2D" uid="uid://br4w7oj47v3o5" path="res://gameproject/assets/fireFly.png" id="2_d8goo"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_8remp"]
-radius = 7.0
+radius = 6.0
 
 [node name="Fly" type="Area2D" unique_id=214640583]
 script = ExtResource("1_ug1e7")
 
 [node name="Polygon2D" type="Polygon2D" parent="." unique_id=745045692]
+visible = false
 position = Vector2(-143, -182)
 color = Color(0, 0, 0, 1)
 polygon = PackedVector2Array(137, 182, 138, 189, 148, 191, 149, 186, 147, 180, 143, 178)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=423216391]
-position = Vector2(0, 1)
+position = Vector2(25, 1)
 shape = SubResource("CircleShape2D_8remp")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1152618770]
+position = Vector2(25, 2)
+scale = Vector2(0.005, 0.005)
+texture = ExtResource("2_d8goo")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
