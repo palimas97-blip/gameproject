@@ -21,7 +21,7 @@ size = Vector2(192, 43)
 [node name="Level" type="Node2D" unique_id=2068462798]
 
 [node name="Frog" parent="." unique_id=2110365311 instance=ExtResource("1_ykwbx")]
-position = Vector2(-335, 237)
+position = Vector2(-182, 217)
 
 [node name="Camera2D" type="Camera2D" parent="Frog" unique_id=334685732]
 position_smoothing_enabled = true

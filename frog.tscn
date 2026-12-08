@@ -1,19 +1,27 @@
 [gd_scene format=3 uid="uid://3obhkhnhvnrk"]
 
 [ext_resource type="Script" uid="uid://0isio8od0scm" path="res://gameproject/frog.gd" id="1_tck17"]
+[ext_resource type="Texture2D" uid="uid://dtrjikux3dhfu" path="res://gameproject/assets/magicFrog.png" id="2_npyv6"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_8remp"]
-size = Vector2(21, 20)
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8remp"]
+radius = 45.0
+height = 102.0
 
 [node name="Frog" type="CharacterBody2D" unique_id=2110365311]
 script = ExtResource("1_tck17")
 
 [node name="Polygon2D" type="Polygon2D" parent="." unique_id=665649760]
+visible = false
 position = Vector2(358.03598, 127.72093)
 scale = Vector2(0.04151631, 0.060021896)
 color = Color(0.003896762, 0.6591874, 0.3506732, 1)
 polygon = PackedVector2Array(1348, 497, 1354, 859, 1902, 871, 1902, 491)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=104985064]
-position = Vector2(425.5, 169)
-shape = SubResource("RectangleShape2D_8remp")
+position = Vector2(279, 155)
+shape = SubResource("CapsuleShape2D_8remp")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1751270119]
+position = Vector2(286, 154)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("2_npyv6")
