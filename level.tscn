@@ -11,10 +11,31 @@
 [ext_resource type="Script" uid="uid://d206sl26d6ywq" path="res://gameproject/potion.gd" id="6_voddy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8remp"]
-size = Vector2(1102.875, 42.5)
+size = Vector2(515.21875, 113)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_y320e"]
-size = Vector2(1102.875, 42.5)
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_voddy"]
+load_path = "res://.godot/imported/platform1.png-2b681f09aebba2964221910dfa500b43.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_irj32"]
+size = Vector2(507, 113)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_qwwgm"]
+load_path = "res://.godot/imported/platform1.png-2b681f09aebba2964221910dfa500b43.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1u0r1"]
+size = Vector2(492.82813, 113)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_nstuo"]
+load_path = "res://.godot/imported/platform1.png-2b681f09aebba2964221910dfa500b43.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7rqfy"]
+size = Vector2(531.6094, 113)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_pwh7t"]
+load_path = "res://.godot/imported/platform1.png-2b681f09aebba2964221910dfa500b43.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x4rh6"]
+size = Vector2(499.60938, 113)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ykwbx"]
 size = Vector2(253, 58.5)
@@ -41,23 +62,84 @@ position_smoothing_enabled = true
 [node name="Ground" type="StaticBody2D" parent="." unique_id=445493812]
 position = Vector2(-43, 115)
 
+[node name="Sprite2D" type="Sprite2D" parent="Ground" unique_id=1231913067]
+position = Vector2(297, 483)
+texture = ExtResource("3_voddy")
+
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Ground" unique_id=1268617550]
-position = Vector2(592.4375, 448)
+position = Vector2(275.39063, 482)
 shape = SubResource("RectangleShape2D_8remp")
 
 [node name="Polygon2D" type="Polygon2D" parent="Ground" unique_id=1349692708]
+visible = false
 position = Vector2(46, 425)
 color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0, 5, 0, 1098, 0, 1098, 22, 1098, 44, -5, 44, -5, 21.272463)
 
-[node name="Ground2" type="StaticBody2D" parent="." unique_id=923047434]
-position = Vector2(1081, 107)
+[node name="Ground2" type="StaticBody2D" parent="." unique_id=301850079]
+position = Vector2(451, 115)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground2" unique_id=18884687]
-position = Vector2(592.4375, 448)
-shape = SubResource("RectangleShape2D_y320e")
+[node name="Sprite2D" type="Sprite2D" parent="Ground2" unique_id=1747187080]
+position = Vector2(290, 483)
+texture = SubResource("CompressedTexture2D_voddy")
 
-[node name="Polygon2D" type="Polygon2D" parent="Ground2" unique_id=734294572]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground2" unique_id=2079186345]
+position = Vector2(292.5, 482.5)
+shape = SubResource("RectangleShape2D_irj32")
+
+[node name="Polygon2D" type="Polygon2D" parent="Ground2" unique_id=1718454242]
+visible = false
+position = Vector2(46, 425)
+color = Color(0.44789565, 0.25549483, 0.12561184, 1)
+polygon = PackedVector2Array(-5, 0, 5, 0, 1098, 0, 1098, 22, 1098, 44, -5, 44, -5, 21.272463)
+
+[node name="Ground3" type="StaticBody2D" parent="." unique_id=1177050711]
+position = Vector2(1078, 115)
+
+[node name="Sprite2D" type="Sprite2D" parent="Ground3" unique_id=1722984610]
+position = Vector2(297, 483)
+texture = SubResource("CompressedTexture2D_qwwgm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground3" unique_id=193398344]
+position = Vector2(282.58594, 482.5)
+shape = SubResource("RectangleShape2D_1u0r1")
+
+[node name="Polygon2D" type="Polygon2D" parent="Ground3" unique_id=2075157011]
+visible = false
+position = Vector2(46, 425)
+color = Color(0.44789565, 0.25549483, 0.12561184, 1)
+polygon = PackedVector2Array(-5, 0, 5, 0, 1098, 0, 1098, 22, 1098, 44, -5, 44, -5, 21.272463)
+
+[node name="Ground4" type="StaticBody2D" parent="." unique_id=2003636407]
+position = Vector2(1564, 115)
+
+[node name="Sprite2D" type="Sprite2D" parent="Ground4" unique_id=915805502]
+position = Vector2(297, 483)
+texture = SubResource("CompressedTexture2D_nstuo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground4" unique_id=473871448]
+position = Vector2(308.8047, 483)
+shape = SubResource("RectangleShape2D_7rqfy")
+
+[node name="Polygon2D" type="Polygon2D" parent="Ground4" unique_id=1802256753]
+visible = false
+position = Vector2(46, 425)
+color = Color(0.44789565, 0.25549483, 0.12561184, 1)
+polygon = PackedVector2Array(-5, 0, 5, 0, 1098, 0, 1098, 22, 1098, 44, -5, 44, -5, 21.272463)
+
+[node name="Ground5" type="StaticBody2D" parent="." unique_id=912158105]
+position = Vector2(2317, 115)
+
+[node name="Sprite2D" type="Sprite2D" parent="Ground5" unique_id=1330617283]
+position = Vector2(297, 483)
+texture = SubResource("CompressedTexture2D_pwh7t")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground5" unique_id=358310183]
+position = Vector2(297.1953, 482)
+shape = SubResource("RectangleShape2D_x4rh6")
+
+[node name="Polygon2D" type="Polygon2D" parent="Ground5" unique_id=1864610274]
+visible = false
 position = Vector2(46, 425)
 color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0, 5, 0, 1098, 0, 1098, 22, 1098, 44, -5, 44, -5, 21.272463)
