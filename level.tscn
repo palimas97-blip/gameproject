@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://dyjs0o4dilvfq" path="res://gameproject/flower.tscn" id="2_dwg2f"]
 [ext_resource type="PackedScene" uid="uid://cgqtpv8ocetxk" path="res://gameproject/spikes.tscn" id="2_y320e"]
 [ext_resource type="PackedScene" uid="uid://bv1spoljqru6a" path="res://gameproject/mirror.tscn" id="3_n0xv1"]
+[ext_resource type="Texture2D" uid="uid://ba5re72tvnagv" path="res://gameproject/assets/platform1.png" id="3_voddy"]
 [ext_resource type="PackedScene" uid="uid://x0g2gqnrebmp" path="res://gameproject/fly.tscn" id="4_f2rtl"]
 [ext_resource type="Script" uid="uid://p085winyr062" path="res://gameproject/mirror.gd" id="4_k4843"]
 [ext_resource type="Script" uid="uid://d206sl26d6ywq" path="res://gameproject/potion.gd" id="6_voddy"]
@@ -16,10 +17,10 @@ size = Vector2(1102.875, 42.5)
 size = Vector2(1102.875, 42.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ykwbx"]
-size = Vector2(192, 43)
+size = Vector2(253, 58.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_n0cti"]
-size = Vector2(192, 43)
+size = Vector2(251, 57.5)
 
 [node name="Level" type="Node2D" unique_id=2068462798]
 
@@ -32,7 +33,7 @@ texture = ExtResource("1_k4843")
 centered = false
 
 [node name="Frog" parent="." unique_id=2110365311 instance=ExtResource("1_ykwbx")]
-position = Vector2(71, 310)
+position = Vector2(-123, 325)
 
 [node name="Camera2D" type="Camera2D" parent="Frog" unique_id=334685732]
 position_smoothing_enabled = true
@@ -62,26 +63,38 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0, 5, 0, 1098, 0, 1098, 22, 1098, 44, -5, 44, -5, 21.272463)
 
 [node name="Platform1" type="StaticBody2D" parent="." unique_id=756528525]
-position = Vector2(579, -42)
+position = Vector2(570, -132)
+
+[node name="Sprite2D" type="Sprite2D" parent="Platform1" unique_id=1122218527]
+position = Vector2(164, 488)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_voddy")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Platform1" unique_id=346448908]
-position = Vector2(137, 446.5)
+position = Vector2(162.5, 489.75)
 shape = SubResource("RectangleShape2D_ykwbx")
 
 [node name="Polygon2D" type="Polygon2D" parent="Platform1" unique_id=72741347]
+visible = false
 position = Vector2(41.87156, 425)
 scale = Vector2(0.17431155, 0.9772729)
 color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
 
 [node name="Platform2" type="StaticBody2D" parent="." unique_id=150729823]
-position = Vector2(253, 29)
+position = Vector2(246, 265)
+
+[node name="Sprite2D" type="Sprite2D" parent="Platform2" unique_id=793116055]
+position = Vector2(132, 190)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_voddy")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Platform2" unique_id=1426732136]
-position = Vector2(137, 446.5)
+position = Vector2(132.5, 190.25)
 shape = SubResource("RectangleShape2D_n0cti")
 
 [node name="Polygon2D" type="Polygon2D" parent="Platform2" unique_id=1960502935]
+visible = false
 position = Vector2(41.87156, 425)
 scale = Vector2(0.17431155, 0.9772729)
 color = Color(0.44789565, 0.25549483, 0.12561184, 1)
@@ -97,7 +110,7 @@ scale = Vector2(0.7, 0.7)
 script = ExtResource("4_k4843")
 
 [node name="Potion" parent="." unique_id=1512046397 instance=ExtResource("2_dwg2f")]
-position = Vector2(345, 375)
+position = Vector2(342, 327)
 scale = Vector2(2, 2)
 script = ExtResource("6_voddy")
 
