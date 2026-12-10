@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://x0g2gqnrebmp" path="res://gameproject/fly.tscn" id="4_f2rtl"]
 [ext_resource type="Script" uid="uid://p085winyr062" path="res://gameproject/mirror.gd" id="4_k4843"]
 [ext_resource type="PackedScene" uid="uid://cjg1nd5gqxq2q" path="res://gameproject/fire.tscn" id="5_irj32"]
+[ext_resource type="PackedScene" uid="uid://gvch12ful2yq" path="res://gameproject/poison.tscn" id="5_qwwgm"]
 [ext_resource type="Script" uid="uid://d206sl26d6ywq" path="res://gameproject/potion.gd" id="6_voddy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8remp"]
@@ -186,6 +187,9 @@ polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 
 [node name="Spikes" parent="." unique_id=549624736 instance=ExtResource("2_y320e")]
 position = Vector2(896.99994, 543)
 scale = Vector2(20, 20)
+
+[node name="Posion" parent="." unique_id=40331755 instance=ExtResource("5_qwwgm")]
+position = Vector2(1581, 504)
 
 [node name="Fire" parent="." unique_id=1551818160 instance=ExtResource("5_irj32")]
 position = Vector2(1331, 508.99997)

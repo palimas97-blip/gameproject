@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://gvch12ful2yq"]
+
+[ext_resource type="Script" uid="uid://bxrlbvkcgsl3o" path="res://gameproject/poison.gd" id="1_qlfx8"]
+[ext_resource type="Texture2D" uid="uid://cyl210tf5ck4d" path="res://gameproject/assets/poison.png" id="1_sqmct"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_nw0kh"]
+radius = 30.016663
+height = 111.13844
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8remp"]
+radius = 138.25317
+height = 496.05112
+
+[node name="Posion" type="Area2D" unique_id=40331755]
+script = ExtResource("1_qlfx8")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=685458463]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_sqmct")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1578235843]
+position = Vector2(1.0000001, 5.9604645e-08)
+rotation = 1.0471976
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("CapsuleShape2D_nw0kh")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1905793684]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=73868049]
+position = Vector2(-1, 1)
+rotation = 1.0471976
+scale = Vector2(0.2, 0.2)
+shape = SubResource("CapsuleShape2D_8remp")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
