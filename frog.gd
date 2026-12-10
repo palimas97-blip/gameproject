@@ -1,8 +1,8 @@
 extends CharacterBody2D
 
 
-const SPEED = 300.0
-const JUMP_VELOCITY = -450.0
+const SPEED = 325.0
+const JUMP_VELOCITY = -475.0
 
 var potions_collected: int = 0
 var flies_collected: int = 0
