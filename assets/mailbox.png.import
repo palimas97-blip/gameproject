@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d256pmy2jjy56"
-path="res://.godot/imported/background.png-ad5776f26c89461f999617457579f8ec.ctex"
+uid="uid://qwv78qyyvoxw"
+path="res://.godot/imported/mailbox.png-d299bde03c4515c9ebade4ac40785ad5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://gameproject/assets/background.png"
-dest_files=["res://.godot/imported/background.png-ad5776f26c89461f999617457579f8ec.ctex"]
+source_file="res://gameproject/assets/mailbox.png"
+dest_files=["res://.godot/imported/mailbox.png-d299bde03c4515c9ebade4ac40785ad5.ctex"]
 
 [params]
 
