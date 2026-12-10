@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dhoinn1su0qaq"]
+
+[ext_resource type="Texture2D" uid="uid://cyl210tf5ck4d" path="res://gameproject/assets/poison.png" id="1_qowj5"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8remp"]
+radius = 132.82498
+height = 563.8883
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_nw0kh"]
+radius = 143.0
+height = 568.3524
+
+[node name="Toxic" type="Area2D" unique_id=215983843]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=300945112]
+texture = ExtResource("1_qowj5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1615752706]
+visible = false
+position = Vector2(-3.000002, 15.000001)
+rotation = 1.0471976
+shape = SubResource("CapsuleShape2D_8remp")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1460228215]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=377453607]
+position = Vector2(-6, 3)
+rotation = 1.0471976
+shape = SubResource("CapsuleShape2D_nw0kh")
