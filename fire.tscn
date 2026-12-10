@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cjg1nd5gqxq2q"]
+
+[ext_resource type="Texture2D" uid="uid://dikm64j44afjc" path="res://gameproject/assets/fire.png" id="1_8aou0"]
+[ext_resource type="Script" uid="uid://bmjiuvi5dtvlf" path="res://gameproject/fire.gd" id="1_41xmt"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8remp"]
+radius = 260.00192
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_nw0kh"]
+radius = 220.00227
+
+[node name="Fire" type="Area2D" unique_id=1551818160]
+script = ExtResource("1_41xmt")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1684071236]
+texture = ExtResource("1_8aou0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=333300613]
+visible = false
+position = Vector2(-1, 32)
+shape = SubResource("CircleShape2D_8remp")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1072571774]
+position = Vector2(-1, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=488330666]
+position = Vector2(-4, 46)
+shape = SubResource("CircleShape2D_nw0kh")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

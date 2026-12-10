@@ -16,6 +16,7 @@ color = Color(0.19614312, 0.19614306, 0.19614309, 1)
 polygon = PackedVector2Array(0, 0, 1, -1, 2, 0, 2, -1, 3, 0, 4, -1, 5, 0)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1815988204]
+visible = false
 position = Vector2(2.5, -0.875)
 shape = SubResource("RectangleShape2D_8remp")
 

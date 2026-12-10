@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://ba5re72tvnagv" path="res://gameproject/assets/platform1.png" id="3_voddy"]
 [ext_resource type="PackedScene" uid="uid://x0g2gqnrebmp" path="res://gameproject/fly.tscn" id="4_f2rtl"]
 [ext_resource type="Script" uid="uid://p085winyr062" path="res://gameproject/mirror.gd" id="4_k4843"]
+[ext_resource type="PackedScene" uid="uid://cjg1nd5gqxq2q" path="res://gameproject/fire.tscn" id="5_irj32"]
 [ext_resource type="Script" uid="uid://d206sl26d6ywq" path="res://gameproject/potion.gd" id="6_voddy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8remp"]
@@ -186,6 +187,10 @@ polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 
 position = Vector2(896.99994, 543)
 scale = Vector2(20, 20)
 
+[node name="Fire" parent="." unique_id=1551818160 instance=ExtResource("5_irj32")]
+position = Vector2(1331, 508.99997)
+scale = Vector2(0.2, 0.2)
+
 [node name="Mirror" parent="." unique_id=258122030 instance=ExtResource("3_n0xv1")]
 position = Vector2(697, 336)
 scale = Vector2(0.7, 0.7)
@@ -205,6 +210,7 @@ script = ExtResource("6_voddy")
 position = Vector2(497, 474)
 scale = Vector2(2, 2)
 
+[connection signal="body_entered" from="Fire" to="Frog" method="_on_fire_body_entered"]
 [connection signal="body_entered" from="Mirror" to="Mirror" method="_on_body_entered"]
 [connection signal="body_entered" from="Potion" to="Potion" method="_on_body_entered"]
 [connection signal="body_entered" from="Potion2" to="Potion2" method="_on_body_entered"]
