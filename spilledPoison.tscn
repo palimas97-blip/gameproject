@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://bqgfh5cgk82sr"]
+
+[ext_resource type="Texture2D" uid="uid://cyl210tf5ck4d" path="res://gameproject/assets/poison.png" id="1_23pj4"]
+[ext_resource type="Script" uid="uid://d286gdjt5urom" path="res://gameproject/spilled_poison.gd" id="1_ci0j4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8remp"]
+size = Vector2(458.75, 333.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nw0kh"]
+size = Vector2(576, 415)
+
+[node name="Spilled Poison" type="Area2D" unique_id=2139161508]
+script = ExtResource("1_ci0j4")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1389434154]
+texture = ExtResource("1_23pj4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=137609054]
+visible = false
+position = Vector2(-5, -1)
+shape = SubResource("RectangleShape2D_8remp")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1960597310]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=2032132512]
+position = Vector2(-1, 4)
+shape = SubResource("RectangleShape2D_nw0kh")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

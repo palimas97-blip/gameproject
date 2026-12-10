@@ -9,6 +9,7 @@ var flies_collected: int = 0
 var mirrors_collected: int = 0
 var damage_taken: int = 0
 var fire_damage_taken: int = 0
+var poison_damage_taken: int = 0
 
 func _physics_process(delta: float) -> void:
 	 #Add the gravity.
