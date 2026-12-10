@@ -25,3 +25,8 @@ shape = SubResource("CapsuleShape2D_8remp")
 position = Vector2(286, 154)
 scale = Vector2(0.05, 0.05)
 texture = ExtResource("2_npyv6")
+
+[node name="InvincibilityTimer" type="Timer" parent="." unique_id=1243291522]
+one_shot = true
+
+[connection signal="timeout" from="InvincibilityTimer" to="." method="_on_invincibility_timer_timeout"]

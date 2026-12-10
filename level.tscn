@@ -335,10 +335,11 @@ position = Vector2(2559, 545)
 scale = Vector2(10, 10)
 
 [node name="Posion" parent="." unique_id=40331755 instance=ExtResource("5_qwwgm")]
-position = Vector2(1581, 504)
+position = Vector2(1512.0001, 521.00006)
+rotation = 0.34906584
 
 [node name="Fire" parent="." unique_id=1551818160 instance=ExtResource("5_irj32")]
-position = Vector2(1331, 508.99997)
+position = Vector2(1962, 502.99997)
 scale = Vector2(0.2, 0.2)
 
 [node name="Mirror" parent="." unique_id=258122030 instance=ExtResource("3_n0xv1")]
