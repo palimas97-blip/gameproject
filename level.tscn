@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://pqlal5tox032"]
 
-[ext_resource type="Texture2D" uid="uid://d256pmy2jjy56" path="res://gameproject/assets/background.png" id="1_k4843"]
+[ext_resource type="Texture2D" uid="uid://bkug42cvyu7ey" path="res://gameproject/assets/background2.png" id="1_qwwgm"]
 [ext_resource type="PackedScene" uid="uid://3obhkhnhvnrk" path="res://gameproject/frog.tscn" id="1_ykwbx"]
 [ext_resource type="PackedScene" uid="uid://dyjs0o4dilvfq" path="res://gameproject/flower.tscn" id="2_dwg2f"]
 [ext_resource type="PackedScene" uid="uid://cgqtpv8ocetxk" path="res://gameproject/spikes.tscn" id="2_y320e"]
@@ -48,17 +48,20 @@ size = Vector2(251, 57.5)
 [node name="Level" type="Node2D" unique_id=2068462798]
 
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=1216339236]
+scroll_offset = Vector2(-985, -364)
+repeat_size = Vector2(6912, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=1738450280]
 z_index = -10
-position = Vector2(2, -303)
-texture = ExtResource("1_k4843")
+position = Vector2(3, -649)
+texture = ExtResource("1_qwwgm")
 centered = false
 
 [node name="Frog" parent="." unique_id=2110365311 instance=ExtResource("1_ykwbx")]
 position = Vector2(-123, 325)
 
 [node name="Camera2D" type="Camera2D" parent="Frog" unique_id=334685732]
+offset = Vector2(300, 0)
 position_smoothing_enabled = true
 
 [node name="Ground" type="StaticBody2D" parent="." unique_id=445493812]
