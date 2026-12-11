@@ -29,4 +29,8 @@ texture = ExtResource("2_npyv6")
 [node name="InvincibilityTimer" type="Timer" parent="." unique_id=1243291522]
 one_shot = true
 
+[node name="FlashTimer" type="Timer" parent="." unique_id=653546221]
+wait_time = 0.1
+
 [connection signal="timeout" from="InvincibilityTimer" to="." method="_on_invincibility_timer_timeout"]
+[connection signal="timeout" from="FlashTimer" to="." method="_on_flash_timer_timeout"]

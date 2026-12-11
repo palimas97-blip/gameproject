@@ -1,13 +1,14 @@
 extends CharacterBody2D
 
 
-
+@onready var frog_sprite = $Sprite2D
 
 const SPEED = 325.0
 const JUMP_VELOCITY = -475.0
 
 var is_invincible: bool = false
 var is_knocked_back: bool = false
+var flash_count: int = 0
 
 var potions_collected: int = 0
 var flies_collected: int = 0
@@ -31,7 +32,9 @@ func _physics_process(delta: float) -> void:
 			velocity.x = direction * SPEED
 		else:
 			velocity.x = move_toward(velocity.x, 0, SPEED)
-
+	else:
+		velocity.x = move_toward(velocity.x, 0, 100.0 * delta)
+	
 	move_and_slide()
 	
 	
@@ -40,6 +43,9 @@ func take_damage():
 		return
 			
 	is_invincible = true
+	frog_sprite.modulate = Color.RED
+	flash_count = 0
+	$FlashTimer.start()
 	$InvincibilityTimer.start()
 	velocity.y = -250.0
 	
@@ -50,4 +56,18 @@ func take_damage():
 func _on_invincibility_timer_timeout() -> void:
 	is_invincible = false
 	is_knocked_back = false
+	$FlashTimer.stop()
+	frog_sprite.modulate = Color.WHITE
 	
+
+
+func _on_flash_timer_timeout() -> void:
+	if frog_sprite.modulate == Color.RED:
+		frog_sprite.modulate = Color.WHITE
+		flash_count += 1
+		
+		if flash_count >= 2:
+			$FlashTimer.stop()
+			
+	else:
+		frog_sprite.modulate = Color.RED
