@@ -65,6 +65,12 @@ load_path = "res://.godot/imported/groundLong.png-6b514714f6bfeec98b5be4e2d5ba0a
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_x4nvl"]
 size = Vector2(1000.21875, 113)
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_85suu"]
+load_path = "res://.godot/imported/groundLong.png-6b514714f6bfeec98b5be4e2d5ba0ae7.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p7fxa"]
+size = Vector2(1000.21875, 113)
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ykwbx"]
 size = Vector2(253, 58.5)
 
@@ -254,6 +260,23 @@ position = Vector2(46, 425)
 color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0, 5, 0, 1098, 0, 1098, 22, 1098, 44, -5, 44, -5, 21.272463)
 
+[node name="Ground 10 (Long)" type="StaticBody2D" parent="." unique_id=602379587]
+position = Vector2(7300, 115)
+
+[node name="Sprite2D" type="Sprite2D" parent="Ground 10 (Long)" unique_id=2052741833]
+position = Vector2(518, 482)
+texture = SubResource("CompressedTexture2D_85suu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground 10 (Long)" unique_id=533169419]
+position = Vector2(517.8906, 482)
+shape = SubResource("RectangleShape2D_p7fxa")
+
+[node name="Polygon2D" type="Polygon2D" parent="Ground 10 (Long)" unique_id=197570542]
+visible = false
+position = Vector2(46, 425)
+color = Color(0.44789565, 0.25549483, 0.12561184, 1)
+polygon = PackedVector2Array(-5, 0, 5, 0, 1098, 0, 1098, 22, 1098, 44, -5, 44, -5, 21.272463)
+
 [node name="Platform1" type="StaticBody2D" parent="." unique_id=756528525]
 position = Vector2(570, -132)
 
@@ -293,7 +316,7 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
 
 [node name="Platform3" type="StaticBody2D" parent="." unique_id=455931357]
-position = Vector2(3951, 213)
+position = Vector2(3922, 255)
 
 [node name="Sprite2D" type="Sprite2D" parent="Platform3" unique_id=1965240751]
 position = Vector2(132, 190)
@@ -312,7 +335,7 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
 
 [node name="Platform4" type="StaticBody2D" parent="." unique_id=1897036214]
-position = Vector2(4174, -1)
+position = Vector2(4148, 141)
 
 [node name="Sprite2D" type="Sprite2D" parent="Platform4" unique_id=1746088146]
 position = Vector2(132, 190)
@@ -331,16 +354,17 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
 
 [node name="Spikes" parent="." unique_id=549624736 instance=ExtResource("2_y320e")]
-position = Vector2(2559, 545)
-scale = Vector2(10, 10)
+position = Vector2(2559, 546.00006)
+scale = Vector2(7, 7)
 
 [node name="Posion" parent="." unique_id=40331755 instance=ExtResource("5_qwwgm")]
-position = Vector2(1512.0001, 521.00006)
+position = Vector2(1509, 531)
 rotation = 0.34906584
+scale = Vector2(0.7, 0.7)
 
 [node name="Fire" parent="." unique_id=1551818160 instance=ExtResource("5_irj32")]
-position = Vector2(1962, 502.99997)
-scale = Vector2(0.2, 0.2)
+position = Vector2(1962.0001, 517)
+scale = Vector2(0.15, 0.15)
 
 [node name="Mirror" parent="." unique_id=258122030 instance=ExtResource("3_n0xv1")]
 position = Vector2(697, 336)
@@ -362,8 +386,8 @@ position = Vector2(497, 474)
 scale = Vector2(2, 2)
 
 [node name="Mail box" type="Area2D" parent="." unique_id=1910517663]
-position = Vector2(5096, 471.00003)
-scale = Vector2(0.3, 0.3)
+position = Vector2(5765, 486)
+scale = Vector2(0.25, 0.25)
 
 [node name="Sprite2D" type="Sprite2D" parent="Mail box" unique_id=1660129647]
 position = Vector2(6967, -6)
