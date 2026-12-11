@@ -11,7 +11,10 @@ func _ready() -> void:
 		fire_sprite.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		fire_sprite.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		
-		fire_sprite.size = Vector2(120,120)
+		var random_size = randf_range(80.0,160.0)
+		fire_sprite.size = Vector2(random_size, random_size)
+		fire_sprite.pivot_offset = fire_sprite.size / 2
+		fire_sprite.rotation = deg_to_rad(randf_range(0,360))
 		fire_sprite.position = Vector2 (
 			randi_range(0, 530),
 			randi_range(0, 330)
