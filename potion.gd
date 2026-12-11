@@ -13,6 +13,8 @@ func _process(delta: float) -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.name == "Frog":
-		body.potions_collected +=1
-		print("Potions collected: ", body.potions_collected)
+		#body.potions_collected +=1
+		#print("Potions collected: ", body.potions_collected)
+		GameManager.potions_collected +=1
+		print("Potions collected: ", GameManager.potions_collected)
 		queue_free()

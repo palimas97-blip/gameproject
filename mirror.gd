@@ -13,6 +13,8 @@ func _process(delta: float) -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.name == "Frog":
-		body.mirrors_collected +=1
-		print("Mirrors collected: ", body.mirrors_collected)
+		#body.mirrors_collected +=1
+		#print("Mirrors collected: ", body.mirrors_collected)
+		GameManager.mirrors_collected +=1
+		print("Mirrors collected: ", GameManager.mirrors_collected)
 		queue_free()

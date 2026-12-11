@@ -13,6 +13,6 @@ func _process(delta: float) -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.name == "Frog" and not body.is_invincible:
-		body.fire_damage_taken += 1;
+		GameManager.fire_damage_taken += 1;
 		body.take_damage()
-		print ("Fire damage taken: ", body.fire_damage_taken)
+		print ("Fire damage taken: ", GameManager.fire_damage_taken)
