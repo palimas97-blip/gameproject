@@ -278,7 +278,7 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0, 5, 0, 1098, 0, 1098, 22, 1098, 44, -5, 44, -5, 21.272463)
 
 [node name="Platform1" type="StaticBody2D" parent="." unique_id=756528525]
-position = Vector2(570, -132)
+position = Vector2(565, -197)
 
 [node name="Sprite2D" type="Sprite2D" parent="Platform1" unique_id=1122218527]
 position = Vector2(164, 488)
@@ -297,7 +297,7 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
 
 [node name="Platform2" type="StaticBody2D" parent="." unique_id=150729823]
-position = Vector2(246, 265)
+position = Vector2(247, 212)
 
 [node name="Sprite2D" type="Sprite2D" parent="Platform2" unique_id=793116055]
 position = Vector2(132, 190)
