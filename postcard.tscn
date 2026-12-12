@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://ddvarrbb1udry" path="res://gameproject/assets/postcard.png" id="1_jj5pd"]
 [ext_resource type="Script" uid="uid://cr2dnesrn63gy" path="res://gameproject/generated_art.gd" id="2_7yidm"]
-[ext_resource type="Texture2D" uid="uid://lgcqmtww6f2g" path="res://gameproject/assets/artFire.png" id="3_6spbm"]
+[ext_resource type="Texture2D" uid="uid://deyyw36ckef2p" path="res://gameproject/assets/fireArt2.png" id="3_7yidm"]
 
 [node name="Postcard" type="Control" unique_id=702237725]
 layout_mode = 3
@@ -29,4 +29,4 @@ offset_top = 80.0
 offset_right = 840.0
 offset_bottom = 530.0
 script = ExtResource("2_7yidm")
-fire_shape = ExtResource("3_6spbm")
+fire_shape = ExtResource("3_7yidm")
