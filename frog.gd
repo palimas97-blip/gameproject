@@ -4,7 +4,7 @@ extends CharacterBody2D
 @onready var frog_sprite = $Sprite2D
 
 const SPEED = 325.0
-const JUMP_VELOCITY = -475.0
+const JUMP_VELOCITY = -575.0
 
 var is_invincible: bool = false
 var is_knocked_back: bool = false

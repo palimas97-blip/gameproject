@@ -83,6 +83,72 @@ load_path = "res://.godot/imported/platform1.png-2b681f09aebba2964221910dfa500b4
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dtna3"]
 size = Vector2(251, 57.5)
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_p7fxa"]
+load_path = "res://.godot/imported/platform1.png-2b681f09aebba2964221910dfa500b43.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wda7w"]
+size = Vector2(251, 57.5)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_t6web"]
+load_path = "res://.godot/imported/platform1.png-2b681f09aebba2964221910dfa500b43.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wyc3j"]
+size = Vector2(251, 57.5)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_bc476"]
+load_path = "res://.godot/imported/platform1.png-2b681f09aebba2964221910dfa500b43.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d1jld"]
+size = Vector2(251, 57.5)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_or0jx"]
+load_path = "res://.godot/imported/platform1.png-2b681f09aebba2964221910dfa500b43.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ridp8"]
+size = Vector2(251, 57.5)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_wda7w"]
+load_path = "res://.godot/imported/platform1.png-2b681f09aebba2964221910dfa500b43.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t6web"]
+size = Vector2(251, 57.5)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_wyc3j"]
+load_path = "res://.godot/imported/platform1.png-2b681f09aebba2964221910dfa500b43.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bc476"]
+size = Vector2(251, 57.5)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_d1jld"]
+load_path = "res://.godot/imported/platform1.png-2b681f09aebba2964221910dfa500b43.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_or0jx"]
+size = Vector2(251, 57.5)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ridp8"]
+load_path = "res://.godot/imported/platform1.png-2b681f09aebba2964221910dfa500b43.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lpmbd"]
+size = Vector2(251, 57.5)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_dgy8i"]
+load_path = "res://.godot/imported/platform1.png-2b681f09aebba2964221910dfa500b43.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o5ka7"]
+size = Vector2(251, 57.5)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_lpmbd"]
+load_path = "res://.godot/imported/platform1.png-2b681f09aebba2964221910dfa500b43.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dgy8i"]
+size = Vector2(251, 57.5)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_o5ka7"]
+load_path = "res://.godot/imported/platform1.png-2b681f09aebba2964221910dfa500b43.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mdyiv"]
+size = Vector2(251, 57.5)
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nw0kh"]
 size = Vector2(334, 502)
 
@@ -176,7 +242,7 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0, 5, 0, 1098, 0, 1098, 22, 1098, 44, -5, 44, -5, 21.272463)
 
 [node name="Ground 5 (Long)" type="StaticBody2D" parent="." unique_id=541509585]
-position = Vector2(3510, 115)
+position = Vector2(3642, 115)
 
 [node name="Sprite2D" type="Sprite2D" parent="Ground 5 (Long)" unique_id=1650791858]
 position = Vector2(518, 482)
@@ -193,7 +259,7 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0, 5, 0, 1098, 0, 1098, 22, 1098, 44, -5, 44, -5, 21.272463)
 
 [node name="Ground 6 (Short-attached)" type="StaticBody2D" parent="." unique_id=912158105]
-position = Vector2(4554, 115)
+position = Vector2(4797, 115)
 
 [node name="Sprite2D" type="Sprite2D" parent="Ground 6 (Short-attached)" unique_id=1330617283]
 position = Vector2(297, 483)
@@ -210,7 +276,7 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0, 5, 0, 1098, 0, 1098, 22, 1098, 44, -5, 44, -5, 21.272463)
 
 [node name="Ground 7 (Short)" type="StaticBody2D" parent="." unique_id=1755057373]
-position = Vector2(5139, 115)
+position = Vector2(5553, 115)
 
 [node name="Sprite2D" type="Sprite2D" parent="Ground 7 (Short)" unique_id=1806314577]
 position = Vector2(297, 483)
@@ -227,7 +293,7 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0, 5, 0, 1098, 0, 1098, 22, 1098, 44, -5, 44, -5, 21.272463)
 
 [node name="Ground 8 (Short)" type="StaticBody2D" parent="." unique_id=379961621]
-position = Vector2(5709, 115)
+position = Vector2(6236, 115)
 
 [node name="Sprite2D" type="Sprite2D" parent="Ground 8 (Short)" unique_id=1674991407]
 position = Vector2(297, 483)
@@ -244,7 +310,7 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0, 5, 0, 1098, 0, 1098, 22, 1098, 44, -5, 44, -5, 21.272463)
 
 [node name="Ground 9 (Long)" type="StaticBody2D" parent="." unique_id=406683823]
-position = Vector2(6315, 114)
+position = Vector2(7028, 114)
 
 [node name="Sprite2D" type="Sprite2D" parent="Ground 9 (Long)" unique_id=1757835730]
 position = Vector2(518, 482)
@@ -261,7 +327,7 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0, 5, 0, 1098, 0, 1098, 22, 1098, 44, -5, 44, -5, 21.272463)
 
 [node name="Ground 10 (Long)" type="StaticBody2D" parent="." unique_id=602379587]
-position = Vector2(7300, 115)
+position = Vector2(8224, 115)
 
 [node name="Sprite2D" type="Sprite2D" parent="Ground 10 (Long)" unique_id=2052741833]
 position = Vector2(518, 482)
@@ -316,7 +382,7 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
 
 [node name="Platform3" type="StaticBody2D" parent="." unique_id=455931357]
-position = Vector2(3922, 255)
+position = Vector2(3916, 174)
 
 [node name="Sprite2D" type="Sprite2D" parent="Platform3" unique_id=1965240751]
 position = Vector2(132, 190)
@@ -335,7 +401,7 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
 
 [node name="Platform4" type="StaticBody2D" parent="." unique_id=1897036214]
-position = Vector2(4148, 141)
+position = Vector2(4148, 33)
 
 [node name="Sprite2D" type="Sprite2D" parent="Platform4" unique_id=1746088146]
 position = Vector2(132, 190)
@@ -347,6 +413,215 @@ position = Vector2(132.5, 190.25)
 shape = SubResource("RectangleShape2D_dtna3")
 
 [node name="Polygon2D" type="Polygon2D" parent="Platform4" unique_id=249343411]
+visible = false
+position = Vector2(41.87156, 425)
+scale = Vector2(0.17431155, 0.9772729)
+color = Color(0.44789565, 0.25549483, 0.12561184, 1)
+polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
+
+[node name="Platform5" type="StaticBody2D" parent="." unique_id=738129304]
+position = Vector2(2106, 214)
+
+[node name="Sprite2D" type="Sprite2D" parent="Platform5" unique_id=1046701512]
+position = Vector2(132, 190)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("CompressedTexture2D_p7fxa")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform5" unique_id=1952173855]
+position = Vector2(132.5, 190.25)
+shape = SubResource("RectangleShape2D_wda7w")
+
+[node name="Polygon2D" type="Polygon2D" parent="Platform5" unique_id=1265967799]
+visible = false
+position = Vector2(41.87156, 425)
+scale = Vector2(0.17431155, 0.9772729)
+color = Color(0.44789565, 0.25549483, 0.12561184, 1)
+polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
+
+[node name="Platform6" type="StaticBody2D" parent="." unique_id=748941284]
+position = Vector2(2338, 71)
+
+[node name="Sprite2D" type="Sprite2D" parent="Platform6" unique_id=1349831789]
+position = Vector2(132, 190)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("CompressedTexture2D_t6web")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform6" unique_id=1791817132]
+position = Vector2(132.5, 190.25)
+shape = SubResource("RectangleShape2D_wyc3j")
+
+[node name="Polygon2D" type="Polygon2D" parent="Platform6" unique_id=308468274]
+visible = false
+position = Vector2(41.87156, 425)
+scale = Vector2(0.17431155, 0.9772729)
+color = Color(0.44789565, 0.25549483, 0.12561184, 1)
+polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
+
+[node name="Platform7" type="StaticBody2D" parent="." unique_id=1689014247]
+position = Vector2(2577, -104)
+
+[node name="Sprite2D" type="Sprite2D" parent="Platform7" unique_id=1612198450]
+position = Vector2(132, 190)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("CompressedTexture2D_bc476")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform7" unique_id=915326466]
+position = Vector2(132.5, 190.25)
+shape = SubResource("RectangleShape2D_d1jld")
+
+[node name="Polygon2D" type="Polygon2D" parent="Platform7" unique_id=855685020]
+visible = false
+position = Vector2(41.87156, 425)
+scale = Vector2(0.17431155, 0.9772729)
+color = Color(0.44789565, 0.25549483, 0.12561184, 1)
+polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
+
+[node name="Platform8" type="StaticBody2D" parent="." unique_id=1323420379]
+position = Vector2(3005, 80)
+
+[node name="Sprite2D" type="Sprite2D" parent="Platform8" unique_id=1846695765]
+position = Vector2(132, 190)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("CompressedTexture2D_or0jx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform8" unique_id=2030709061]
+position = Vector2(132.5, 190.25)
+shape = SubResource("RectangleShape2D_ridp8")
+
+[node name="Polygon2D" type="Polygon2D" parent="Platform8" unique_id=116202936]
+visible = false
+position = Vector2(41.87156, 425)
+scale = Vector2(0.17431155, 0.9772729)
+color = Color(0.44789565, 0.25549483, 0.12561184, 1)
+polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
+
+[node name="Platform9" type="StaticBody2D" parent="." unique_id=325073497]
+position = Vector2(4958, 202)
+
+[node name="Sprite2D" type="Sprite2D" parent="Platform9" unique_id=1988472927]
+position = Vector2(132, 190)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("CompressedTexture2D_wda7w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform9" unique_id=660477554]
+position = Vector2(132.5, 190.25)
+shape = SubResource("RectangleShape2D_t6web")
+
+[node name="Polygon2D" type="Polygon2D" parent="Platform9" unique_id=972936654]
+visible = false
+position = Vector2(41.87156, 425)
+scale = Vector2(0.17431155, 0.9772729)
+color = Color(0.44789565, 0.25549483, 0.12561184, 1)
+polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
+
+[node name="Platform10" type="StaticBody2D" parent="." unique_id=978242668]
+position = Vector2(5976, 178)
+
+[node name="Sprite2D" type="Sprite2D" parent="Platform10" unique_id=732281222]
+position = Vector2(132, 190)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("CompressedTexture2D_wyc3j")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform10" unique_id=1527945406]
+position = Vector2(132.5, 190.25)
+shape = SubResource("RectangleShape2D_bc476")
+
+[node name="Polygon2D" type="Polygon2D" parent="Platform10" unique_id=1005168304]
+visible = false
+position = Vector2(41.87156, 425)
+scale = Vector2(0.17431155, 0.9772729)
+color = Color(0.44789565, 0.25549483, 0.12561184, 1)
+polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
+
+[node name="Platform11" type="StaticBody2D" parent="." unique_id=1215260925]
+position = Vector2(6188, -1)
+
+[node name="Sprite2D" type="Sprite2D" parent="Platform11" unique_id=1422665706]
+position = Vector2(132, 190)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("CompressedTexture2D_d1jld")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform11" unique_id=110052457]
+position = Vector2(132.5, 190.25)
+shape = SubResource("RectangleShape2D_or0jx")
+
+[node name="Polygon2D" type="Polygon2D" parent="Platform11" unique_id=314901232]
+visible = false
+position = Vector2(41.87156, 425)
+scale = Vector2(0.17431155, 0.9772729)
+color = Color(0.44789565, 0.25549483, 0.12561184, 1)
+polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
+
+[node name="Platform12" type="StaticBody2D" parent="." unique_id=114405371]
+position = Vector2(6399, -154)
+
+[node name="Sprite2D" type="Sprite2D" parent="Platform12" unique_id=1403696353]
+position = Vector2(132, 190)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("CompressedTexture2D_ridp8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform12" unique_id=534949428]
+position = Vector2(132.5, 190.25)
+shape = SubResource("RectangleShape2D_lpmbd")
+
+[node name="Polygon2D" type="Polygon2D" parent="Platform12" unique_id=1156260901]
+visible = false
+position = Vector2(41.87156, 425)
+scale = Vector2(0.17431155, 0.9772729)
+color = Color(0.44789565, 0.25549483, 0.12561184, 1)
+polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
+
+[node name="Platform13" type="StaticBody2D" parent="." unique_id=7286654]
+position = Vector2(6805, -154)
+
+[node name="Sprite2D" type="Sprite2D" parent="Platform13" unique_id=722661194]
+position = Vector2(132, 190)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("CompressedTexture2D_dgy8i")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform13" unique_id=1854516301]
+position = Vector2(132.5, 190.25)
+shape = SubResource("RectangleShape2D_o5ka7")
+
+[node name="Polygon2D" type="Polygon2D" parent="Platform13" unique_id=1354563468]
+visible = false
+position = Vector2(41.87156, 425)
+scale = Vector2(0.17431155, 0.9772729)
+color = Color(0.44789565, 0.25549483, 0.12561184, 1)
+polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
+
+[node name="Platform14" type="StaticBody2D" parent="." unique_id=1430370335]
+position = Vector2(6784, 171)
+
+[node name="Sprite2D" type="Sprite2D" parent="Platform14" unique_id=1732617596]
+position = Vector2(132, 190)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("CompressedTexture2D_lpmbd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform14" unique_id=1520690425]
+position = Vector2(132.5, 190.25)
+shape = SubResource("RectangleShape2D_dgy8i")
+
+[node name="Polygon2D" type="Polygon2D" parent="Platform14" unique_id=1051990057]
+visible = false
+position = Vector2(41.87156, 425)
+scale = Vector2(0.17431155, 0.9772729)
+color = Color(0.44789565, 0.25549483, 0.12561184, 1)
+polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
+
+[node name="Platform15" type="StaticBody2D" parent="." unique_id=2074544834]
+position = Vector2(7145, 21)
+
+[node name="Sprite2D" type="Sprite2D" parent="Platform15" unique_id=914382928]
+position = Vector2(132, 190)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("CompressedTexture2D_o5ka7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform15" unique_id=850700394]
+position = Vector2(132.5, 190.25)
+shape = SubResource("RectangleShape2D_mdyiv")
+
+[node name="Polygon2D" type="Polygon2D" parent="Platform15" unique_id=2032959652]
 visible = false
 position = Vector2(41.87156, 425)
 scale = Vector2(0.17431155, 0.9772729)
@@ -367,22 +642,109 @@ position = Vector2(1962.0001, 517)
 scale = Vector2(0.15, 0.15)
 
 [node name="Mirror" parent="." unique_id=258122030 instance=ExtResource("3_n0xv1")]
-position = Vector2(697, 336)
+position = Vector2(710, 207.00002)
+scale = Vector2(0.7, 0.7)
+script = ExtResource("4_k4843")
+
+[node name="Mirror2" parent="." unique_id=1809494889 instance=ExtResource("3_n0xv1")]
+position = Vector2(1633, 363)
+scale = Vector2(0.7, 0.7)
+script = ExtResource("4_k4843")
+
+[node name="Mirror3" parent="." unique_id=1296654042 instance=ExtResource("3_n0xv1")]
+position = Vector2(2675, 482)
+scale = Vector2(0.7, 0.7)
+script = ExtResource("4_k4843")
+
+[node name="Mirror4" parent="." unique_id=1567215578 instance=ExtResource("3_n0xv1")]
+position = Vector2(2679, -22.99997)
+scale = Vector2(0.7, 0.7)
+script = ExtResource("4_k4843")
+
+[node name="Mirror5" parent="." unique_id=82762851 instance=ExtResource("3_n0xv1")]
+position = Vector2(3924, 282)
+scale = Vector2(0.7, 0.7)
+script = ExtResource("4_k4843")
+
+[node name="Mirror6" parent="." unique_id=647820619 instance=ExtResource("3_n0xv1")]
+position = Vector2(4713, 472)
 scale = Vector2(0.7, 0.7)
 script = ExtResource("4_k4843")
 
 [node name="Potion" parent="." unique_id=1512046397 instance=ExtResource("2_dwg2f")]
-position = Vector2(342, 327)
+position = Vector2(321, 276)
 scale = Vector2(2, 2)
 script = ExtResource("6_voddy")
 
 [node name="Potion2" parent="." unique_id=243201150 instance=ExtResource("2_dwg2f")]
-position = Vector2(535, 301)
+position = Vector2(794, 371)
+scale = Vector2(2, 2)
+script = ExtResource("6_voddy")
+
+[node name="Potion3" parent="." unique_id=1063067331 instance=ExtResource("2_dwg2f")]
+position = Vector2(1198, 438)
+scale = Vector2(2, 2)
+script = ExtResource("6_voddy")
+
+[node name="Potion4" parent="." unique_id=319105672 instance=ExtResource("2_dwg2f")]
+position = Vector2(2355, 101)
+scale = Vector2(2, 2)
+script = ExtResource("6_voddy")
+
+[node name="Potion5" parent="." unique_id=975467273 instance=ExtResource("2_dwg2f")]
+position = Vector2(3249, 424)
+scale = Vector2(2, 2)
+script = ExtResource("6_voddy")
+
+[node name="Potion6" parent="." unique_id=1465257069 instance=ExtResource("2_dwg2f")]
+position = Vector2(2949, 132)
+scale = Vector2(2, 2)
+script = ExtResource("6_voddy")
+
+[node name="Potion7" parent="." unique_id=438541896 instance=ExtResource("2_dwg2f")]
+position = Vector2(4191, 453)
+scale = Vector2(2, 2)
+script = ExtResource("6_voddy")
+
+[node name="Potion8" parent="." unique_id=1756161281 instance=ExtResource("2_dwg2f")]
+position = Vector2(5516, 444)
 scale = Vector2(2, 2)
 script = ExtResource("6_voddy")
 
 [node name="Fly" parent="." unique_id=214640583 instance=ExtResource("4_f2rtl")]
-position = Vector2(497, 474)
+position = Vector2(287, 479)
+scale = Vector2(2, 2)
+
+[node name="Fly2" parent="." unique_id=1552648428 instance=ExtResource("4_f2rtl")]
+position = Vector2(608, 136)
+scale = Vector2(2, 2)
+
+[node name="Fly3" parent="." unique_id=1569480195 instance=ExtResource("4_f2rtl")]
+position = Vector2(740, 467)
+scale = Vector2(2, 2)
+
+[node name="Fly4" parent="." unique_id=18591329 instance=ExtResource("4_f2rtl")]
+position = Vector2(3068, 384)
+scale = Vector2(2, 2)
+
+[node name="Fly5" parent="." unique_id=448156144 instance=ExtResource("4_f2rtl")]
+position = Vector2(2683, 176)
+scale = Vector2(2, 2)
+
+[node name="Fly6" parent="." unique_id=830986909 instance=ExtResource("4_f2rtl")]
+position = Vector2(3790, 470)
+scale = Vector2(2, 2)
+
+[node name="Fly7" parent="." unique_id=338069063 instance=ExtResource("4_f2rtl")]
+position = Vector2(4219, 175)
+scale = Vector2(2, 2)
+
+[node name="Fly8" parent="." unique_id=1914923951 instance=ExtResource("4_f2rtl")]
+position = Vector2(5055, 476)
+scale = Vector2(2, 2)
+
+[node name="Fly9" parent="." unique_id=1973024669 instance=ExtResource("4_f2rtl")]
+position = Vector2(5134, 315)
 scale = Vector2(2, 2)
 
 [node name="Mail box" type="Area2D" parent="." unique_id=1910517663]
@@ -405,5 +767,16 @@ shape = SubResource("RectangleShape2D_l2j0l")
 
 [connection signal="body_entered" from="Fire" to="Frog" method="_on_fire_body_entered"]
 [connection signal="body_entered" from="Mirror" to="Mirror" method="_on_body_entered"]
+[connection signal="body_entered" from="Mirror2" to="Mirror2" method="_on_body_entered"]
+[connection signal="body_entered" from="Mirror3" to="Mirror3" method="_on_body_entered"]
+[connection signal="body_entered" from="Mirror4" to="Mirror4" method="_on_body_entered"]
+[connection signal="body_entered" from="Mirror5" to="Mirror5" method="_on_body_entered"]
+[connection signal="body_entered" from="Mirror6" to="Mirror6" method="_on_body_entered"]
 [connection signal="body_entered" from="Potion" to="Potion" method="_on_body_entered"]
 [connection signal="body_entered" from="Potion2" to="Potion2" method="_on_body_entered"]
+[connection signal="body_entered" from="Potion3" to="Potion3" method="_on_body_entered"]
+[connection signal="body_entered" from="Potion4" to="Potion4" method="_on_body_entered"]
+[connection signal="body_entered" from="Potion5" to="Potion5" method="_on_body_entered"]
+[connection signal="body_entered" from="Potion6" to="Potion6" method="_on_body_entered"]
+[connection signal="body_entered" from="Potion7" to="Potion7" method="_on_body_entered"]
+[connection signal="body_entered" from="Potion8" to="Potion8" method="_on_body_entered"]
