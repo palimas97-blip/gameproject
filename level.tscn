@@ -382,7 +382,7 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
 
 [node name="Platform3" type="StaticBody2D" parent="." unique_id=455931357]
-position = Vector2(3916, 174)
+position = Vector2(3916, 217)
 
 [node name="Sprite2D" type="Sprite2D" parent="Platform3" unique_id=1965240751]
 position = Vector2(132, 190)
@@ -401,7 +401,7 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
 
 [node name="Platform4" type="StaticBody2D" parent="." unique_id=1897036214]
-position = Vector2(4148, 33)
+position = Vector2(4148, 89)
 
 [node name="Sprite2D" type="Sprite2D" parent="Platform4" unique_id=1746088146]
 position = Vector2(132, 190)
@@ -515,7 +515,7 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
 
 [node name="Platform10" type="StaticBody2D" parent="." unique_id=978242668]
-position = Vector2(5976, 178)
+position = Vector2(5976, 212)
 
 [node name="Sprite2D" type="Sprite2D" parent="Platform10" unique_id=732281222]
 position = Vector2(132, 190)
@@ -534,7 +534,7 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
 
 [node name="Platform11" type="StaticBody2D" parent="." unique_id=1215260925]
-position = Vector2(6188, -1)
+position = Vector2(6193, 47)
 
 [node name="Sprite2D" type="Sprite2D" parent="Platform11" unique_id=1422665706]
 position = Vector2(132, 190)
@@ -553,7 +553,7 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
 
 [node name="Platform12" type="StaticBody2D" parent="." unique_id=114405371]
-position = Vector2(6399, -154)
+position = Vector2(6400, -92)
 
 [node name="Sprite2D" type="Sprite2D" parent="Platform12" unique_id=1403696353]
 position = Vector2(132, 190)
@@ -572,7 +572,7 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
 
 [node name="Platform13" type="StaticBody2D" parent="." unique_id=7286654]
-position = Vector2(6805, -154)
+position = Vector2(6755, -195)
 
 [node name="Sprite2D" type="Sprite2D" parent="Platform13" unique_id=722661194]
 position = Vector2(132, 190)
@@ -591,7 +591,7 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
 
 [node name="Platform14" type="StaticBody2D" parent="." unique_id=1430370335]
-position = Vector2(6784, 171)
+position = Vector2(6784, 220)
 
 [node name="Sprite2D" type="Sprite2D" parent="Platform14" unique_id=1732617596]
 position = Vector2(132, 190)
@@ -610,7 +610,7 @@ color = Color(0.44789565, 0.25549483, 0.12561184, 1)
 polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 0, 1096.4762, 16.372086, 1096.4762, 21.488373, 1102.2129, 44, -5, 44)
 
 [node name="Platform15" type="StaticBody2D" parent="." unique_id=2074544834]
-position = Vector2(7145, 21)
+position = Vector2(7079, 98)
 
 [node name="Sprite2D" type="Sprite2D" parent="Platform15" unique_id=914382928]
 position = Vector2(132, 190)
@@ -632,13 +632,91 @@ polygon = PackedVector2Array(-5, 0.022720337, 6.473694, 0.022720337, 1096.4762, 
 position = Vector2(2559, 546.00006)
 scale = Vector2(7, 7)
 
+[node name="Spikes2" parent="." unique_id=40003510 instance=ExtResource("2_y320e")]
+position = Vector2(613.00006, 542)
+scale = Vector2(7, 7)
+
+[node name="Spikes3" parent="." unique_id=866031305 instance=ExtResource("2_y320e")]
+position = Vector2(6322.0005, 549)
+scale = Vector2(7, 7)
+
+[node name="Spikes4" parent="." unique_id=1974436677 instance=ExtResource("2_y320e")]
+position = Vector2(7841.001, 545)
+scale = Vector2(7, 7)
+
+[node name="Spikes5" parent="." unique_id=2121370086 instance=ExtResource("2_y320e")]
+position = Vector2(6905, 379.99997)
+scale = Vector2(7, 7)
+
+[node name="Spikes6" parent="." unique_id=1845944995 instance=ExtResource("2_y320e")]
+position = Vector2(3666.9998, 546)
+scale = Vector2(7, 7)
+
+[node name="Spikes7" parent="." unique_id=137605242 instance=ExtResource("2_y320e")]
+position = Vector2(5682, 542)
+scale = Vector2(7, 7)
+
+[node name="Spikes8" parent="." unique_id=552752946 instance=ExtResource("2_y320e")]
+position = Vector2(6770, -36)
+scale = Vector2(7, 7)
+
+[node name="Spikes9" parent="." unique_id=1160746551 instance=ExtResource("2_y320e")]
+position = Vector2(2624, 59.000023)
+scale = Vector2(7, 7)
+
 [node name="Posion" parent="." unique_id=40331755 instance=ExtResource("5_qwwgm")]
-position = Vector2(1509, 531)
+position = Vector2(1318, 529)
+rotation = 0.34906584
+scale = Vector2(0.7, 0.7)
+
+[node name="Posion2" parent="." unique_id=1522889546 instance=ExtResource("5_qwwgm")]
+position = Vector2(6363, 193.00012)
+rotation = 0.34906584
+scale = Vector2(0.7, 0.7)
+
+[node name="Posion3" parent="." unique_id=1573952830 instance=ExtResource("5_qwwgm")]
+position = Vector2(4445.0005, 524.99994)
+rotation = 0.34906584
+scale = Vector2(0.7, 0.7)
+
+[node name="Posion4" parent="." unique_id=78191530 instance=ExtResource("5_qwwgm")]
+position = Vector2(3189.9998, 223.99994)
+rotation = 0.34906584
+scale = Vector2(0.7, 0.7)
+
+[node name="Posion5" parent="." unique_id=1051980474 instance=ExtResource("5_qwwgm")]
+position = Vector2(7453.001, 531.99994)
+rotation = 0.34906584
+scale = Vector2(0.7, 0.7)
+
+[node name="Posion6" parent="." unique_id=1472622169 instance=ExtResource("5_qwwgm")]
+position = Vector2(5231, 534)
+rotation = 0.34906584
+scale = Vector2(0.7, 0.7)
+
+[node name="Posion7" parent="." unique_id=1462100933 instance=ExtResource("5_qwwgm")]
+position = Vector2(2192, 356.99997)
 rotation = 0.34906584
 scale = Vector2(0.7, 0.7)
 
 [node name="Fire" parent="." unique_id=1551818160 instance=ExtResource("5_irj32")]
 position = Vector2(1962.0001, 517)
+scale = Vector2(0.15, 0.15)
+
+[node name="Fire2" parent="." unique_id=1141684239 instance=ExtResource("5_irj32")]
+position = Vector2(4209, 521)
+scale = Vector2(0.15, 0.15)
+
+[node name="Fire3" parent="." unique_id=488288397 instance=ExtResource("5_irj32")]
+position = Vector2(7280, 229)
+scale = Vector2(0.15, 0.15)
+
+[node name="Fire4" parent="." unique_id=282012228 instance=ExtResource("5_irj32")]
+position = Vector2(5092, 335.00003)
+scale = Vector2(0.15, 0.15)
+
+[node name="Fire5" parent="." unique_id=1068944274 instance=ExtResource("5_irj32")]
+position = Vector2(8507, 515)
 scale = Vector2(0.15, 0.15)
 
 [node name="Mirror" parent="." unique_id=258122030 instance=ExtResource("3_n0xv1")]
@@ -647,7 +725,7 @@ scale = Vector2(0.7, 0.7)
 script = ExtResource("4_k4843")
 
 [node name="Mirror2" parent="." unique_id=1809494889 instance=ExtResource("3_n0xv1")]
-position = Vector2(1633, 363)
+position = Vector2(1665, 461)
 scale = Vector2(0.7, 0.7)
 script = ExtResource("4_k4843")
 
@@ -662,12 +740,42 @@ scale = Vector2(0.7, 0.7)
 script = ExtResource("4_k4843")
 
 [node name="Mirror5" parent="." unique_id=82762851 instance=ExtResource("3_n0xv1")]
-position = Vector2(3924, 282)
+position = Vector2(3924, 306)
 scale = Vector2(0.7, 0.7)
 script = ExtResource("4_k4843")
 
 [node name="Mirror6" parent="." unique_id=647820619 instance=ExtResource("3_n0xv1")]
 position = Vector2(4713, 472)
+scale = Vector2(0.7, 0.7)
+script = ExtResource("4_k4843")
+
+[node name="Mirror7" parent="." unique_id=1397546598 instance=ExtResource("3_n0xv1")]
+position = Vector2(461, 355.00003)
+scale = Vector2(0.7, 0.7)
+script = ExtResource("4_k4843")
+
+[node name="Mirror8" parent="." unique_id=1045675652 instance=ExtResource("3_n0xv1")]
+position = Vector2(5780, 461)
+scale = Vector2(0.7, 0.7)
+script = ExtResource("4_k4843")
+
+[node name="Mirror9" parent="." unique_id=418243270 instance=ExtResource("3_n0xv1")]
+position = Vector2(7029, 478)
+scale = Vector2(0.7, 0.7)
+script = ExtResource("4_k4843")
+
+[node name="Mirror10" parent="." unique_id=874334571 instance=ExtResource("3_n0xv1")]
+position = Vector2(6855, -92.99994)
+scale = Vector2(0.7, 0.7)
+script = ExtResource("4_k4843")
+
+[node name="Mirror11" parent="." unique_id=1680744909 instance=ExtResource("3_n0xv1")]
+position = Vector2(8508, 472.99994)
+scale = Vector2(0.7, 0.7)
+script = ExtResource("4_k4843")
+
+[node name="Mirror12" parent="." unique_id=1122045727 instance=ExtResource("3_n0xv1")]
+position = Vector2(7920, 484)
 scale = Vector2(0.7, 0.7)
 script = ExtResource("4_k4843")
 
@@ -682,7 +790,7 @@ scale = Vector2(2, 2)
 script = ExtResource("6_voddy")
 
 [node name="Potion3" parent="." unique_id=1063067331 instance=ExtResource("2_dwg2f")]
-position = Vector2(1198, 438)
+position = Vector2(1453, 436)
 scale = Vector2(2, 2)
 script = ExtResource("6_voddy")
 
@@ -711,8 +819,42 @@ position = Vector2(5516, 444)
 scale = Vector2(2, 2)
 script = ExtResource("6_voddy")
 
+[node name="Potion9" parent="." unique_id=242773239 instance=ExtResource("2_dwg2f")]
+position = Vector2(480, 449)
+scale = Vector2(2, 2)
+script = ExtResource("6_voddy")
+
+[node name="Potion10" parent="." unique_id=277854998 instance=ExtResource("2_dwg2f")]
+position = Vector2(4907, 202)
+scale = Vector2(2, 2)
+script = ExtResource("6_voddy")
+
+[node name="Potion11" parent="." unique_id=1675812410 instance=ExtResource("2_dwg2f")]
+position = Vector2(6724, 292)
+scale = Vector2(2, 2)
+script = ExtResource("6_voddy")
+
+[node name="Potion12" parent="." unique_id=805535098 instance=ExtResource("2_dwg2f")]
+position = Vector2(6434, -41)
+scale = Vector2(2, 2)
+script = ExtResource("6_voddy")
+
+[node name="Potion13" parent="." unique_id=1018209885 instance=ExtResource("2_dwg2f")]
+position = Vector2(5917, 285)
+scale = Vector2(2, 2)
+script = ExtResource("6_voddy")
+
+[node name="Potion14" parent="." unique_id=354691109 instance=ExtResource("2_dwg2f")]
+position = Vector2(7059, 153)
+scale = Vector2(2, 2)
+script = ExtResource("6_voddy")
+
 [node name="Fly" parent="." unique_id=214640583 instance=ExtResource("4_f2rtl")]
 position = Vector2(287, 479)
+scale = Vector2(2, 2)
+
+[node name="Fly10" parent="." unique_id=1606940 instance=ExtResource("4_f2rtl")]
+position = Vector2(1816, 395)
 scale = Vector2(2, 2)
 
 [node name="Fly2" parent="." unique_id=1552648428 instance=ExtResource("4_f2rtl")]
@@ -747,8 +889,36 @@ scale = Vector2(2, 2)
 position = Vector2(5134, 315)
 scale = Vector2(2, 2)
 
+[node name="Fly11" parent="." unique_id=1405040663 instance=ExtResource("4_f2rtl")]
+position = Vector2(2214, 321)
+scale = Vector2(2, 2)
+
+[node name="Fly12" parent="." unique_id=383596405 instance=ExtResource("4_f2rtl")]
+position = Vector2(6364, 416)
+scale = Vector2(2, 2)
+
+[node name="Fly13" parent="." unique_id=405591050 instance=ExtResource("4_f2rtl")]
+position = Vector2(6704, 92)
+scale = Vector2(2, 2)
+
+[node name="Fly14" parent="." unique_id=1810908925 instance=ExtResource("4_f2rtl")]
+position = Vector2(6803, -119)
+scale = Vector2(2, 2)
+
+[node name="Fly15" parent="." unique_id=923280771 instance=ExtResource("4_f2rtl")]
+position = Vector2(7208, 484)
+scale = Vector2(2, 2)
+
+[node name="Fly16" parent="." unique_id=1822943195 instance=ExtResource("4_f2rtl")]
+position = Vector2(6039, 264)
+scale = Vector2(2, 2)
+
+[node name="Fly17" parent="." unique_id=311314642 instance=ExtResource("4_f2rtl")]
+position = Vector2(6481, 178)
+scale = Vector2(2, 2)
+
 [node name="Mail box" type="Area2D" parent="." unique_id=1910517663]
-position = Vector2(5765, 486)
+position = Vector2(7177, 490)
 scale = Vector2(0.25, 0.25)
 
 [node name="Sprite2D" type="Sprite2D" parent="Mail box" unique_id=1660129647]
@@ -766,12 +936,22 @@ position = Vector2(6968, -18.25)
 shape = SubResource("RectangleShape2D_l2j0l")
 
 [connection signal="body_entered" from="Fire" to="Frog" method="_on_fire_body_entered"]
+[connection signal="body_entered" from="Fire2" to="Frog" method="_on_fire_body_entered"]
+[connection signal="body_entered" from="Fire3" to="Frog" method="_on_fire_body_entered"]
+[connection signal="body_entered" from="Fire4" to="Frog" method="_on_fire_body_entered"]
+[connection signal="body_entered" from="Fire5" to="Frog" method="_on_fire_body_entered"]
 [connection signal="body_entered" from="Mirror" to="Mirror" method="_on_body_entered"]
 [connection signal="body_entered" from="Mirror2" to="Mirror2" method="_on_body_entered"]
 [connection signal="body_entered" from="Mirror3" to="Mirror3" method="_on_body_entered"]
 [connection signal="body_entered" from="Mirror4" to="Mirror4" method="_on_body_entered"]
 [connection signal="body_entered" from="Mirror5" to="Mirror5" method="_on_body_entered"]
 [connection signal="body_entered" from="Mirror6" to="Mirror6" method="_on_body_entered"]
+[connection signal="body_entered" from="Mirror7" to="Mirror7" method="_on_body_entered"]
+[connection signal="body_entered" from="Mirror8" to="Mirror8" method="_on_body_entered"]
+[connection signal="body_entered" from="Mirror9" to="Mirror9" method="_on_body_entered"]
+[connection signal="body_entered" from="Mirror10" to="Mirror10" method="_on_body_entered"]
+[connection signal="body_entered" from="Mirror11" to="Mirror11" method="_on_body_entered"]
+[connection signal="body_entered" from="Mirror12" to="Mirror12" method="_on_body_entered"]
 [connection signal="body_entered" from="Potion" to="Potion" method="_on_body_entered"]
 [connection signal="body_entered" from="Potion2" to="Potion2" method="_on_body_entered"]
 [connection signal="body_entered" from="Potion3" to="Potion3" method="_on_body_entered"]
@@ -780,3 +960,9 @@ shape = SubResource("RectangleShape2D_l2j0l")
 [connection signal="body_entered" from="Potion6" to="Potion6" method="_on_body_entered"]
 [connection signal="body_entered" from="Potion7" to="Potion7" method="_on_body_entered"]
 [connection signal="body_entered" from="Potion8" to="Potion8" method="_on_body_entered"]
+[connection signal="body_entered" from="Potion9" to="Potion9" method="_on_body_entered"]
+[connection signal="body_entered" from="Potion10" to="Potion10" method="_on_body_entered"]
+[connection signal="body_entered" from="Potion11" to="Potion11" method="_on_body_entered"]
+[connection signal="body_entered" from="Potion12" to="Potion12" method="_on_body_entered"]
+[connection signal="body_entered" from="Potion13" to="Potion13" method="_on_body_entered"]
+[connection signal="body_entered" from="Potion14" to="Potion14" method="_on_body_entered"]
