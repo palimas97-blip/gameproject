@@ -32,13 +32,14 @@ texture = ExtResource("1_smuob")
 expand_mode = 1
 
 [node name="GeneratedArt" type="Control" parent="." unique_id=926376853]
+clip_contents = true
 layout_mode = 1
 anchors_preset = 0
-offset_left = 334.00003
-offset_top = 255.00002
-offset_right = 1084.0
-offset_bottom = 655.0
-scale = Vector2(0.65, 0.65)
+offset_left = 325.0
+offset_top = 233.0
+offset_right = 1075.0
+offset_bottom = 633.0
+scale = Vector2(0.67, 0.72)
 script = ExtResource("2_7yidm")
 potion_shape = ExtResource("4_6spbm")
 mirror_shape = ExtResource("5_ktrft")
