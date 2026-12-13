@@ -2,9 +2,12 @@
 
 [ext_resource type="Texture2D" uid="uid://ddvarrbb1udry" path="res://gameproject/assets/postcard.png" id="1_jj5pd"]
 [ext_resource type="Script" uid="uid://cr2dnesrn63gy" path="res://gameproject/generated_art.gd" id="2_7yidm"]
-[ext_resource type="Texture2D" uid="uid://deyyw36ckef2p" path="res://gameproject/assets/fireArt2.png" id="3_7yidm"]
+[ext_resource type="Texture2D" uid="uid://da03fgv8ipnai" path="res://gameproject/assets/fireArt.png" id="3_ktrft"]
 [ext_resource type="Texture2D" uid="uid://b1jmqiyq7q3gw" path="res://gameproject/assets/potionArt.png" id="4_6spbm"]
 [ext_resource type="Texture2D" uid="uid://cmuan7woilyjf" path="res://gameproject/assets/mirrorArt.png" id="5_ktrft"]
+[ext_resource type="Texture2D" uid="uid://ciwnluklvdyoi" path="res://gameproject/assets/flyArt.png" id="5_nbb2p"]
+[ext_resource type="Texture2D" uid="uid://78ip73ejc31d" path="res://gameproject/assets/spikeArt.png" id="6_hx4uv"]
+[ext_resource type="Texture2D" uid="uid://d2eae3osxhbeo" path="res://gameproject/assets/poisoArt.png" id="7_hx4uv"]
 
 [node name="Postcard" type="Control" unique_id=702237725]
 layout_mode = 3
@@ -31,6 +34,9 @@ offset_top = 80.0
 offset_right = 840.0
 offset_bottom = 530.0
 script = ExtResource("2_7yidm")
-fire_shape = ExtResource("3_7yidm")
 potion_shape = ExtResource("4_6spbm")
 mirror_shape = ExtResource("5_ktrft")
+fly_shape = ExtResource("5_nbb2p")
+spike_shape = ExtResource("6_hx4uv")
+poison_shape = ExtResource("7_hx4uv")
+fire_shape = ExtResource("3_ktrft")

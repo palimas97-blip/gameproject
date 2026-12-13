@@ -1,8 +1,14 @@
 extends Control
 
-@export var fire_shape: Texture2D
+#collectibles
 @export var potion_shape: Texture2D
 @export var mirror_shape: Texture2D
+@export var fly_shape: Texture2D
+
+#damage
+@export var spike_shape: Texture2D
+@export var poison_shape: Texture2D
+@export var fire_shape: Texture2D
 
 
 # Called when the node enters the scene tree for the first time.
@@ -24,6 +30,45 @@ func _ready() -> void:
 		)
 		
 		add_child(fire_sprite)
+		
+		
+		#poison
+	for i in range(GameManager.poison_damage_taken):
+		var poison_sprite= TextureRect.new()
+		poison_sprite.texture = fly_shape
+		poison_sprite.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		poison_sprite.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		
+		var random_size = randf_range(80.0,160.0)
+		poison_sprite.size = Vector2(random_size, random_size)
+		poison_sprite.pivot_offset = poison_sprite.size / 2
+		poison_sprite.rotation = deg_to_rad(randf_range(0,360))
+		poison_sprite.position = Vector2 (
+			randi_range(0, 530),
+			randi_range(0, 330)
+		)
+		
+		add_child(poison_sprite)
+
+
+		#spike
+	for i in range(GameManager.damage_taken):
+		var spike_sprite= TextureRect.new()
+		spike_sprite.texture = spike_shape
+		spike_sprite.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		spike_sprite.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		
+		var random_size = randf_range(80.0,160.0)
+		spike_sprite.size = Vector2(random_size, random_size)
+		spike_sprite.pivot_offset = spike_sprite.size / 2
+		spike_sprite.rotation = deg_to_rad(randf_range(0,360))
+		spike_sprite.position = Vector2 (
+			randi_range(0, 530),
+			randi_range(0, 330)
+		)
+		
+		add_child(spike_sprite)
+
 
 		#potion
 	for i in range(GameManager.potions_collected):
@@ -60,6 +105,24 @@ func _ready() -> void:
 		)
 		
 		add_child(mirror_sprite)
+		
+		#fly
+	for i in range(GameManager.flies_collected):
+		var fly_sprite= TextureRect.new()
+		fly_sprite.texture = fly_shape
+		fly_sprite.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		fly_sprite.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		
+		var random_size = randf_range(80.0,160.0)
+		fly_sprite.size = Vector2(random_size, random_size)
+		fly_sprite.pivot_offset = fly_sprite.size / 2
+		fly_sprite.rotation = deg_to_rad(randf_range(0,360))
+		fly_sprite.position = Vector2 (
+			randi_range(0, 530),
+			randi_range(0, 330)
+		)
+		
+		add_child(fly_sprite)
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
