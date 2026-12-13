@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://hedqiqwpeq3q"]
 
-[ext_resource type="Texture2D" uid="uid://bl7xfcomhr16l" path="res://gameproject/assets/endScreen.png" id="1_hx4uv"]
+[ext_resource type="Texture2D" uid="uid://d0pcl7ly5prpn" path="res://gameproject/assets/NewEndScreen.png" id="1_smuob"]
 [ext_resource type="Script" uid="uid://cr2dnesrn63gy" path="res://gameproject/generated_art.gd" id="2_7yidm"]
 [ext_resource type="Texture2D" uid="uid://da03fgv8ipnai" path="res://gameproject/assets/fireArt.png" id="3_ktrft"]
 [ext_resource type="Texture2D" uid="uid://b1jmqiyq7q3gw" path="res://gameproject/assets/potionArt.png" id="4_6spbm"]
@@ -8,6 +8,8 @@
 [ext_resource type="Texture2D" uid="uid://ciwnluklvdyoi" path="res://gameproject/assets/flyArt.png" id="5_nbb2p"]
 [ext_resource type="Texture2D" uid="uid://78ip73ejc31d" path="res://gameproject/assets/spikeArt.png" id="6_hx4uv"]
 [ext_resource type="Texture2D" uid="uid://d2eae3osxhbeo" path="res://gameproject/assets/poisoArt.png" id="7_hx4uv"]
+[ext_resource type="Texture2D" uid="uid://b56lu56vt1snx" path="res://gameproject/assets/defaultPlayAgain.png" id="9_smuob"]
+[ext_resource type="Texture2D" uid="uid://b3obhj3qfnyxw" path="res://gameproject/assets/hoverPlayAgain.png" id="10_jthtv"]
 
 [node name="Postcard" type="Control" unique_id=702237725]
 layout_mode = 3
@@ -24,7 +26,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("1_hx4uv")
+texture = ExtResource("1_smuob")
 expand_mode = 1
 
 [node name="GeneratedArt" type="Control" parent="." unique_id=926376853]
@@ -42,3 +44,13 @@ fly_shape = ExtResource("6_hx4uv")
 spike_shape = ExtResource("3_ktrft")
 poison_shape = ExtResource("7_hx4uv")
 fire_shape = ExtResource("5_nbb2p")
+
+[node name="PlayAgainButton" type="TextureButton" parent="." unique_id=591956495]
+layout_mode = 0
+offset_left = 487.0
+offset_top = 561.0
+offset_right = 1487.0
+offset_bottom = 906.0
+scale = Vector2(0.2, 0.2)
+texture_normal = ExtResource("9_smuob")
+texture_pressed = ExtResource("10_jthtv")
