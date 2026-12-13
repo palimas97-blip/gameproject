@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://0isio8od0scm" path="res://gameproject/frog.gd" id="1_tck17"]
 [ext_resource type="Texture2D" uid="uid://dtrjikux3dhfu" path="res://gameproject/assets/magicFrog.png" id="2_npyv6"]
+[ext_resource type="AudioStream" uid="uid://b78vxwytvj73d" path="res://gameproject/assets/running.wav" id="3_frjhc"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8remp"]
 radius = 42.0
@@ -31,6 +32,9 @@ one_shot = true
 
 [node name="FlashTimer" type="Timer" parent="." unique_id=653546221]
 wait_time = 0.1
+
+[node name="MovementSound" type="AudioStreamPlayer" parent="." unique_id=1562709327]
+stream = ExtResource("3_frjhc")
 
 [connection signal="timeout" from="InvincibilityTimer" to="." method="_on_invincibility_timer_timeout"]
 [connection signal="timeout" from="FlashTimer" to="." method="_on_flash_timer_timeout"]

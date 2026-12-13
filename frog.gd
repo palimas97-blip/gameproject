@@ -2,6 +2,7 @@ extends CharacterBody2D
 
 
 @onready var frog_sprite = $Sprite2D
+@onready var movement_sound= $MovementSound
 
 const SPEED = 325.0
 const JUMP_VELOCITY = -575.0
@@ -39,8 +40,15 @@ func _physics_process(delta: float) -> void:
 		var direction := Input.get_axis("ui_left", "ui_right")
 		if direction:
 			velocity.x = direction * SPEED
+			
+			if not movement_sound.playing:
+				movement_sound.play()
+				
 		else:
 			velocity.x = move_toward(velocity.x, 0, SPEED)
+			
+			movement_sound.stop()
+
 	elif is_respawning:
 		velocity.x = 0
 	else:
