@@ -17,6 +17,11 @@ var damage_taken: int = 0
 var fire_damage_taken: int = 0
 var poison_damage_taken: int = 0
 
+var respawn_position: Vector2
+
+func _ready() -> void:
+	respawn_position = global_position
+
 func _physics_process(delta: float) -> void:
 	 #Add the gravity.
 	if not is_on_floor():
@@ -35,6 +40,9 @@ func _physics_process(delta: float) -> void:
 	else:
 		velocity.x = move_toward(velocity.x, 0, 100.0 * delta)
 	
+	if is_on_floor() and abs(velocity.x) < 10:
+		respawn_position = global_position
+		
 	move_and_slide()
 	
 	
@@ -78,3 +86,7 @@ func _input(event: InputEvent) -> void:
 		if event.keycode== KEY_P:
 			print("P key pressed!")
 			get_tree().change_scene_to_file("res://gameproject/postcard.tscn")
+
+func respawn() -> void:
+	global_position= respawn_position
+	velocity = Vector2.ZERO

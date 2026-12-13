@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://pqlal5tox032"]
 
+[ext_resource type="Script" uid="uid://xp3rl6ttfvoy" path="res://gameproject/level.gd" id="1_7rqfy"]
 [ext_resource type="Texture2D" uid="uid://bkug42cvyu7ey" path="res://gameproject/assets/background2.png" id="1_qwwgm"]
 [ext_resource type="PackedScene" uid="uid://3obhkhnhvnrk" path="res://gameproject/frog.tscn" id="1_ykwbx"]
 [ext_resource type="PackedScene" uid="uid://dyjs0o4dilvfq" path="res://gameproject/flower.tscn" id="2_dwg2f"]
@@ -155,7 +156,11 @@ size = Vector2(334, 502)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_l2j0l"]
 size = Vector2(368, 531.5)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1ylj0"]
+size = Vector2(9936, 89)
+
 [node name="Level" type="Node2D" unique_id=2068462798]
+script = ExtResource("1_7rqfy")
 
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=1216339236]
 scroll_offset = Vector2(-985, -364)
@@ -935,6 +940,12 @@ shape = SubResource("RectangleShape2D_nw0kh")
 position = Vector2(6968, -18.25)
 shape = SubResource("RectangleShape2D_l2j0l")
 
+[node name="FallZone" type="Area2D" parent="." unique_id=1925010616]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="FallZone" unique_id=323583909]
+position = Vector2(4731, 1093)
+shape = SubResource("RectangleShape2D_1ylj0")
+
 [connection signal="body_entered" from="Fire" to="Frog" method="_on_fire_body_entered"]
 [connection signal="body_entered" from="Fire2" to="Frog" method="_on_fire_body_entered"]
 [connection signal="body_entered" from="Fire3" to="Frog" method="_on_fire_body_entered"]
@@ -966,3 +977,4 @@ shape = SubResource("RectangleShape2D_l2j0l")
 [connection signal="body_entered" from="Potion12" to="Potion12" method="_on_body_entered"]
 [connection signal="body_entered" from="Potion13" to="Potion13" method="_on_body_entered"]
 [connection signal="body_entered" from="Potion14" to="Potion14" method="_on_body_entered"]
+[connection signal="body_entered" from="FallZone" to="." method="_on_fall_zone_body_entered"]
