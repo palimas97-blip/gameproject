@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://hedqiqwpeq3q"]
 
-[ext_resource type="Texture2D" uid="uid://ddvarrbb1udry" path="res://gameproject/assets/postcard.png" id="1_jj5pd"]
+[ext_resource type="Texture2D" uid="uid://bl7xfcomhr16l" path="res://gameproject/assets/endScreen.png" id="1_hx4uv"]
 [ext_resource type="Script" uid="uid://cr2dnesrn63gy" path="res://gameproject/generated_art.gd" id="2_7yidm"]
 [ext_resource type="Texture2D" uid="uid://da03fgv8ipnai" path="res://gameproject/assets/fireArt.png" id="3_ktrft"]
 [ext_resource type="Texture2D" uid="uid://b1jmqiyq7q3gw" path="res://gameproject/assets/potionArt.png" id="4_6spbm"]
@@ -19,20 +19,22 @@ grow_vertical = 2
 
 [node name="PostcardBackground" type="TextureRect" parent="." unique_id=1118967425]
 layout_mode = 1
-offset_left = 156.0
-offset_top = 44.0
-offset_right = 996.0
-offset_bottom = 604.0
-texture = ExtResource("1_jj5pd")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_hx4uv")
 expand_mode = 1
 
 [node name="GeneratedArt" type="Control" parent="." unique_id=926376853]
 layout_mode = 1
 anchors_preset = 0
-offset_left = 199.0
-offset_top = 136.0
-offset_right = 949.0
-offset_bottom = 536.0
+offset_left = 334.00003
+offset_top = 255.00002
+offset_right = 1084.0
+offset_bottom = 655.0
+scale = Vector2(0.65, 0.65)
 script = ExtResource("2_7yidm")
 potion_shape = ExtResource("4_6spbm")
 mirror_shape = ExtResource("5_ktrft")
