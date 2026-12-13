@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://pqlal5tox032"]
 
 [ext_resource type="Script" uid="uid://xp3rl6ttfvoy" path="res://gameproject/level.gd" id="1_7rqfy"]
-[ext_resource type="Texture2D" uid="uid://bkug42cvyu7ey" path="res://gameproject/assets/background2.png" id="1_qwwgm"]
 [ext_resource type="PackedScene" uid="uid://3obhkhnhvnrk" path="res://gameproject/frog.tscn" id="1_ykwbx"]
+[ext_resource type="Texture2D" uid="uid://cjeteslowgm7i" path="res://gameproject/assets/background3.png" id="2_7rqfy"]
 [ext_resource type="PackedScene" uid="uid://dyjs0o4dilvfq" path="res://gameproject/flower.tscn" id="2_dwg2f"]
 [ext_resource type="PackedScene" uid="uid://cgqtpv8ocetxk" path="res://gameproject/spikes.tscn" id="2_y320e"]
 [ext_resource type="Texture2D" uid="uid://3lg8httiuio2" path="res://gameproject/assets/groundLong.png" id="3_1u0r1"]
@@ -157,7 +157,7 @@ size = Vector2(334, 502)
 size = Vector2(368, 531.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1ylj0"]
-size = Vector2(9936, 89)
+size = Vector2(9936, 199.5)
 
 [node name="Level" type="Node2D" unique_id=2068462798]
 script = ExtResource("1_7rqfy")
@@ -168,8 +168,8 @@ repeat_size = Vector2(6912, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=1738450280]
 z_index = -10
-position = Vector2(3, -649)
-texture = ExtResource("1_qwwgm")
+position = Vector2(197, -826)
+texture = ExtResource("2_7rqfy")
 centered = false
 
 [node name="Frog" parent="." unique_id=2110365311 instance=ExtResource("1_ykwbx")]
@@ -177,6 +177,7 @@ position = Vector2(-123, 325)
 
 [node name="Camera2D" type="Camera2D" parent="Frog" unique_id=685863893]
 offset = Vector2(200, 0)
+limit_bottom = 90000000
 
 [node name="Ground 1 (Long)" type="StaticBody2D" parent="." unique_id=445493812]
 position = Vector2(-43, 115)
@@ -941,9 +942,10 @@ position = Vector2(6968, -18.25)
 shape = SubResource("RectangleShape2D_l2j0l")
 
 [node name="FallZone" type="Area2D" parent="." unique_id=1925010616]
+position = Vector2(9, -255)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="FallZone" unique_id=323583909]
-position = Vector2(4731, 1093)
+position = Vector2(4732, 1035)
 shape = SubResource("RectangleShape2D_1ylj0")
 
 [connection signal="body_entered" from="Fire" to="Frog" method="_on_fire_body_entered"]

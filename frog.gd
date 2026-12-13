@@ -18,12 +18,16 @@ var fire_damage_taken: int = 0
 var poison_damage_taken: int = 0
 
 var respawn_position: Vector2
+var is_respawning: bool = false
 
 func _ready() -> void:
 	respawn_position = global_position
 
 func _physics_process(delta: float) -> void:
-	 #Add the gravity.
+	if is_respawning:
+		frog_sprite.rotation += 4.0 * delta
+	
+	#Add the gravity.
 	if not is_on_floor():
 		velocity += get_gravity() * delta
 
@@ -31,12 +35,14 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_just_pressed("ui_accept") and is_on_floor():
 		velocity.y = JUMP_VELOCITY
 
-	if not is_knocked_back:
+	if not is_knocked_back and not is_respawning:
 		var direction := Input.get_axis("ui_left", "ui_right")
 		if direction:
 			velocity.x = direction * SPEED
 		else:
 			velocity.x = move_toward(velocity.x, 0, SPEED)
+	elif is_respawning:
+		velocity.x = 0
 	else:
 		velocity.x = move_toward(velocity.x, 0, 100.0 * delta)
 	
@@ -88,5 +94,15 @@ func _input(event: InputEvent) -> void:
 			get_tree().change_scene_to_file("res://gameproject/postcard.tscn")
 
 func respawn() -> void:
+	#set_physics_process(false)
+	if is_respawning: 
+		return
+		
+	is_respawning = true
+	print("Respawning: ", is_respawning)
+	await get_tree().create_timer(1.0).timeout
 	global_position= respawn_position
+	frog_sprite.rotation = 0
 	velocity = Vector2.ZERO
+	set_physics_process(true)
+	is_respawning = false
