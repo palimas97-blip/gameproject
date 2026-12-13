@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bthldfeosrv5v"]
 
-[ext_resource type="Script" uid="uid://b0vpsd8i2c4hg" path="res://gameproject/start_screen.gd" id="1_qnqax"]
+[ext_resource type="Script" uid="uid://b0vpsd8i2c4hg" path="res://gameproject/start_screen.gd" id="1_5pdf1"]
 [ext_resource type="Texture2D" uid="uid://1vygnt5daxnu" path="res://gameproject/assets/NewStartPage.png" id="2_5pdf1"]
 [ext_resource type="Texture2D" uid="uid://bpse6celgvvme" path="res://gameproject/assets/defaultButton.png" id="3_qo3gr"]
 [ext_resource type="Texture2D" uid="uid://ddovkk7yn2xqu" path="res://gameproject/assets/hoverButton.png" id="4_r3fu6"]
@@ -12,7 +12,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_qnqax")
+script = ExtResource("1_5pdf1")
 
 [node name="Background" type="TextureRect" parent="." unique_id=2066522357]
 layout_mode = 1

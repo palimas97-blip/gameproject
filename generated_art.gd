@@ -10,6 +10,17 @@ extends Control
 @export var poison_shape: Texture2D
 @export var fire_shape: Texture2D
 
+#helper
+#var placed_centers: Array[Vector2] = []
+
+#func get_non_overlapping_position(sprite_size: Vector2, min_distance: float)-> Vector2:
+	#var max_attempts = 50
+	
+	#for i in range(max_attempts):
+		#var test_position = Vector2(
+			#randf_range()
+		#)
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -35,7 +46,7 @@ func _ready() -> void:
 		#poison
 	for i in range(GameManager.poison_damage_taken):
 		var poison_sprite= TextureRect.new()
-		poison_sprite.texture = fly_shape
+		poison_sprite.texture = poison_shape
 		poison_sprite.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		poison_sprite.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		
