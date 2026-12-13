@@ -658,15 +658,15 @@ position = Vector2(4204, 256.0001)
 scale = Vector2(7, 7)
 
 [node name="Spikes13" parent="." unique_id=2026670505 instance=ExtResource("2_y320e")]
-position = Vector2(6478, 545.00006)
+position = Vector2(6442, 547)
 scale = Vector2(7, 7)
 
 [node name="Spikes14" parent="." unique_id=1540543590 instance=ExtResource("2_y320e")]
-position = Vector2(8337, 540)
+position = Vector2(8376, 540.00006)
 scale = Vector2(7, 7)
 
 [node name="Spikes3" parent="." unique_id=866031305 instance=ExtResource("2_y320e")]
-position = Vector2(6322.0005, 549)
+position = Vector2(6295, 549)
 scale = Vector2(7, 7)
 
 [node name="Spikes4" parent="." unique_id=1974436677 instance=ExtResource("2_y320e")]
@@ -774,7 +774,7 @@ position = Vector2(6117, 341)
 scale = Vector2(0.15, 0.15)
 
 [node name="Fire10" parent="." unique_id=210222537 instance=ExtResource("5_irj32")]
-position = Vector2(6468, 42)
+position = Vector2(6573.0005, 44)
 scale = Vector2(0.15, 0.15)
 
 [node name="Fire11" parent="." unique_id=1000146404 instance=ExtResource("5_irj32")]
@@ -782,7 +782,7 @@ position = Vector2(7700, 515)
 scale = Vector2(0.15, 0.15)
 
 [node name="Fire12" parent="." unique_id=1598076745 instance=ExtResource("5_irj32")]
-position = Vector2(6747.0005, 520)
+position = Vector2(6687, 520)
 scale = Vector2(0.15, 0.15)
 
 [node name="Fire2" parent="." unique_id=1141684239 instance=ExtResource("5_irj32")]
@@ -798,11 +798,11 @@ position = Vector2(5092, 335.00003)
 scale = Vector2(0.15, 0.15)
 
 [node name="Fire5" parent="." unique_id=1068944274 instance=ExtResource("5_irj32")]
-position = Vector2(8507, 515)
+position = Vector2(8536, 515)
 scale = Vector2(0.15, 0.15)
 
 [node name="Fire13" parent="." unique_id=1864634677 instance=ExtResource("5_irj32")]
-position = Vector2(8280, 517)
+position = Vector2(8321, 517)
 scale = Vector2(0.15, 0.15)
 
 [node name="Mirror" parent="." unique_id=258122030 instance=ExtResource("3_n0xv1")]
@@ -991,7 +991,7 @@ scale = Vector2(2, 2)
 script = ExtResource("6_voddy")
 
 [node name="Potion26" parent="." unique_id=291887557 instance=ExtResource("2_dwg2f")]
-position = Vector2(7991, 381)
+position = Vector2(7991, 383)
 scale = Vector2(2, 2)
 script = ExtResource("6_voddy")
 

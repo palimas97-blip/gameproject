@@ -20,13 +20,13 @@ func _ready() -> void:
 		fire_sprite.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		fire_sprite.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		
-		var random_size = randf_range(80.0,160.0)
+		var random_size = randf_range(40.0,90.0)
 		fire_sprite.size = Vector2(random_size, random_size)
 		fire_sprite.pivot_offset = fire_sprite.size / 2
 		fire_sprite.rotation = deg_to_rad(randf_range(0,360))
 		fire_sprite.position = Vector2 (
-			randi_range(0, 530),
-			randi_range(0, 330)
+			randf_range(0, size.x - fire_sprite.size.x),
+			randf_range(0, size.y - fire_sprite.size.y)
 		)
 		
 		add_child(fire_sprite)
@@ -39,13 +39,13 @@ func _ready() -> void:
 		poison_sprite.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		poison_sprite.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		
-		var random_size = randf_range(80.0,160.0)
+		var random_size = randf_range(40.0,90.0)
 		poison_sprite.size = Vector2(random_size, random_size)
 		poison_sprite.pivot_offset = poison_sprite.size / 2
 		poison_sprite.rotation = deg_to_rad(randf_range(0,360))
 		poison_sprite.position = Vector2 (
-			randi_range(0, 530),
-			randi_range(0, 330)
+			randf_range(0, size.x - poison_sprite.size.x),
+			randf_range(0, size.y - poison_sprite.size.y)
 		)
 		
 		add_child(poison_sprite)
@@ -58,13 +58,13 @@ func _ready() -> void:
 		spike_sprite.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		spike_sprite.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		
-		var random_size = randf_range(80.0,160.0)
+		var random_size = randf_range(40.0,90.0)
 		spike_sprite.size = Vector2(random_size, random_size)
 		spike_sprite.pivot_offset = spike_sprite.size / 2
 		spike_sprite.rotation = deg_to_rad(randf_range(0,360))
 		spike_sprite.position = Vector2 (
-			randi_range(0, 530),
-			randi_range(0, 330)
+			randf_range(0, size.x - spike_sprite.size.x),
+			randf_range(0, size.y - spike_sprite.size.y)
 		)
 		
 		add_child(spike_sprite)
@@ -77,13 +77,13 @@ func _ready() -> void:
 		potions_collected.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		potions_collected.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		
-		var random_size = randf_range(80.0,160.0)
+		var random_size = randf_range(40.0,90.0)
 		potions_collected.size = Vector2(random_size, random_size)
 		potions_collected.pivot_offset = potions_collected.size / 2
 		potions_collected.rotation = deg_to_rad(randf_range(0,360))
 		potions_collected.position = Vector2 (
-			randi_range(0, 530),
-			randi_range(0, 330)
+			randf_range(0, size.x - potions_collected.size.x),
+			randf_range(0, size.y - potions_collected.size.y)
 		)
 		
 		add_child(potions_collected)
@@ -95,13 +95,13 @@ func _ready() -> void:
 		mirror_sprite.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		mirror_sprite.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		
-		var random_size = randf_range(80.0,160.0)
+		var random_size = randf_range(40.0,90.0)
 		mirror_sprite.size = Vector2(random_size, random_size)
 		mirror_sprite.pivot_offset = mirror_sprite.size / 2
 		mirror_sprite.rotation = deg_to_rad(randf_range(0,360))
 		mirror_sprite.position = Vector2 (
-			randi_range(0, 530),
-			randi_range(0, 330)
+			randf_range(0, size.x - mirror_sprite.size.x),
+			randf_range(0, size.y - mirror_sprite.size.y)
 		)
 		
 		add_child(mirror_sprite)
@@ -113,13 +113,13 @@ func _ready() -> void:
 		fly_sprite.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		fly_sprite.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		
-		var random_size = randf_range(80.0,160.0)
+		var random_size = randf_range(40.0,90.0)
 		fly_sprite.size = Vector2(random_size, random_size)
 		fly_sprite.pivot_offset = fly_sprite.size / 2
 		fly_sprite.rotation = deg_to_rad(randf_range(0,360))
 		fly_sprite.position = Vector2 (
-			randi_range(0, 530),
-			randi_range(0, 330)
+			randf_range(0, size.x - fly_sprite.size.x),
+			randf_range(0, size.y - fly_sprite.size.y)
 		)
 		
 		add_child(fly_sprite)
