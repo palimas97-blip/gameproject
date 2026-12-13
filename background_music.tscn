@@ -2,6 +2,7 @@
 
 [ext_resource type="AudioStream" uid="uid://foqxl0c8cse4" path="res://gameproject/assets/whimsySound.wav" id="1_fdmjg"]
 
-[node name="BackgroundMusic" type="AudioStreamPlayer2D" unique_id=1415801061]
+[node name="BackgroundMusic" type="AudioStreamPlayer" unique_id=691161877]
 stream = ExtResource("1_fdmjg")
+volume_db = -16.314
 autoplay = true

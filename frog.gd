@@ -3,6 +3,7 @@ extends CharacterBody2D
 
 @onready var frog_sprite = $Sprite2D
 @onready var movement_sound= $MovementSound
+@onready var jump_sound = $JumpSound
 
 const SPEED = 325.0
 const JUMP_VELOCITY = -575.0
@@ -35,6 +36,7 @@ func _physics_process(delta: float) -> void:
 	# Handle jump.
 	if Input.is_action_just_pressed("ui_accept") and is_on_floor():
 		velocity.y = JUMP_VELOCITY
+		jump_sound.play()
 
 	if not is_knocked_back and not is_respawning:
 		var direction := Input.get_axis("ui_left", "ui_right")
