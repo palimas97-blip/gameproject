@@ -14,3 +14,8 @@ func _process(delta: float) -> void:
 func _on_fall_zone_body_entered(body: Node2D) -> void:
 	if body.name == "Frog":
 		body.respawn()
+
+
+func _on_mailbox_trigger_body_entered(body: Node2D) -> void:
+	if body.name == "Frog":
+		get_tree().change_scene_to_file("res://gameproject/postcard.tscn")
