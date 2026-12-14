@@ -10,17 +10,6 @@ extends Control
 @export var poison_shape: Texture2D
 @export var fire_shape: Texture2D
 
-#helper
-#var placed_centers: Array[Vector2] = []
-
-#func get_non_overlapping_position(sprite_size: Vector2, min_distance: float)-> Vector2:
-	#var max_attempts = 50
-	
-	#for i in range(max_attempts):
-		#var test_position = Vector2(
-			#randf_range()
-		#)
-
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -31,7 +20,24 @@ func _ready() -> void:
 		fire_sprite.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		fire_sprite.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		
-		var random_size = randf_range(40.0,90.0)
+		var random_layer = randf()
+		var random_size: float
+		
+		#layers
+		if random_layer < 0.1:
+			random_size = randf_range(100.0, 140.0)
+			fire_sprite.z_index = 0
+			
+			
+		elif random_layer <0.7:
+			random_size = randf_range(45.0, 75.0)
+			fire_sprite.z_index = 1
+			
+		else:
+			random_size = randf_range(12.0, 30.0)
+			fire_sprite.z_index = 2
+		
+		
 		fire_sprite.size = Vector2(random_size, random_size)
 		fire_sprite.pivot_offset = fire_sprite.size / 2
 		fire_sprite.rotation = deg_to_rad(randf_range(0,360))
@@ -50,7 +56,24 @@ func _ready() -> void:
 		poison_sprite.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		poison_sprite.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		
-		var random_size = randf_range(40.0,90.0)
+		var random_layer = randf()
+		var random_size: float
+		
+		#layers
+		if random_layer < 0.1:
+			random_size = randf_range(100.0, 140.0)
+			poison_sprite.z_index = 0
+			
+			
+		elif random_layer <0.7:
+			random_size = randf_range(45.0, 75.0)
+			poison_sprite.z_index = 1
+			
+		else:
+			random_size = randf_range(12.0, 30.0)
+			poison_sprite.z_index = 2
+			
+		
 		poison_sprite.size = Vector2(random_size, random_size)
 		poison_sprite.pivot_offset = poison_sprite.size / 2
 		poison_sprite.rotation = deg_to_rad(randf_range(0,360))
@@ -69,7 +92,24 @@ func _ready() -> void:
 		spike_sprite.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		spike_sprite.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		
-		var random_size = randf_range(40.0,90.0)
+		var random_layer = randf()
+		var random_size: float
+		
+		#layers
+		if random_layer < 0.1:
+			random_size = randf_range(100.0, 140.0)
+			spike_sprite.z_index = 0
+			
+			
+		elif random_layer <0.7:
+			random_size = randf_range(45.0, 75.0)
+			spike_sprite.z_index = 1
+			
+		else:
+			random_size = randf_range(12.0, 30.0)
+			spike_sprite.z_index = 2
+			
+			
 		spike_sprite.size = Vector2(random_size, random_size)
 		spike_sprite.pivot_offset = spike_sprite.size / 2
 		spike_sprite.rotation = deg_to_rad(randf_range(0,360))
@@ -88,7 +128,23 @@ func _ready() -> void:
 		potions_collected.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		potions_collected.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		
-		var random_size = randf_range(40.0,90.0)
+		var random_layer = randf()
+		var random_size: float
+		
+		#layers
+		if random_layer < 0.1:
+			random_size = randf_range(100.0, 140.0)
+			potions_collected.z_index = 0
+			
+			
+		elif random_layer <0.7:
+			random_size = randf_range(45.0, 75.0)
+			potions_collected.z_index = 1
+			
+		else:
+			random_size = randf_range(12.0, 30.0)
+			potions_collected.z_index = 2
+			
 		potions_collected.size = Vector2(random_size, random_size)
 		potions_collected.pivot_offset = potions_collected.size / 2
 		potions_collected.rotation = deg_to_rad(randf_range(0,360))
@@ -106,7 +162,24 @@ func _ready() -> void:
 		mirror_sprite.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		mirror_sprite.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		
-		var random_size = randf_range(40.0,90.0)
+		var random_layer = randf()
+		var random_size: float
+		
+		#layers
+		if random_layer < 0.1:
+			random_size = randf_range(100.0, 140.0)
+			mirror_sprite.z_index = 0
+			
+			
+		elif random_layer <0.7:
+			random_size = randf_range(45.0, 75.0)
+			mirror_sprite.z_index = 1
+			
+		else:
+			random_size = randf_range(12.0, 30.0)
+			mirror_sprite.z_index = 2
+			
+			
 		mirror_sprite.size = Vector2(random_size, random_size)
 		mirror_sprite.pivot_offset = mirror_sprite.size / 2
 		mirror_sprite.rotation = deg_to_rad(randf_range(0,360))
@@ -124,7 +197,23 @@ func _ready() -> void:
 		fly_sprite.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		fly_sprite.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		
-		var random_size = randf_range(40.0,90.0)
+		var random_layer = randf()
+		var random_size: float
+		
+		#layers
+		if random_layer < 0.1:
+			random_size = randf_range(100.0, 140.0)
+			fly_sprite.z_index = 0
+			
+			
+		elif random_layer <0.7:
+			random_size = randf_range(45.0, 75.0)
+			fly_sprite.z_index = 1
+			
+		else:
+			random_size = randf_range(12.0, 30.0)
+			fly_sprite.z_index = 2
+			
 		fly_sprite.size = Vector2(random_size, random_size)
 		fly_sprite.pivot_offset = fly_sprite.size / 2
 		fly_sprite.rotation = deg_to_rad(randf_range(0,360))
