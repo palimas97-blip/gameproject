@@ -10,7 +10,10 @@
 [ext_resource type="Texture2D" uid="uid://78ip73ejc31d" path="res://gameproject/assets/spikeArt.png" id="6_hx4uv"]
 [ext_resource type="Texture2D" uid="uid://d2eae3osxhbeo" path="res://gameproject/assets/poisoArt.png" id="7_hx4uv"]
 [ext_resource type="Texture2D" uid="uid://b56lu56vt1snx" path="res://gameproject/assets/defaultPlayAgain.png" id="9_smuob"]
+[ext_resource type="Texture2D" uid="uid://dtqhty22dq2yk" path="res://gameproject/assets/dots2.png" id="10_fehbg"]
 [ext_resource type="Texture2D" uid="uid://b3obhj3qfnyxw" path="res://gameproject/assets/hoverPlayAgain.png" id="10_jthtv"]
+[ext_resource type="Texture2D" uid="uid://v6dpsnrg68tk" path="res://gameproject/assets/lines.png" id="11_a48dr"]
+[ext_resource type="Texture2D" uid="uid://3ct28euxy8ny" path="res://gameproject/assets/waves.png" id="12_jkj3f"]
 
 [node name="Postcard" type="Control" unique_id=702237725]
 layout_mode = 3
@@ -47,6 +50,9 @@ fly_shape = ExtResource("6_hx4uv")
 spike_shape = ExtResource("3_ktrft")
 poison_shape = ExtResource("7_hx4uv")
 fire_shape = ExtResource("5_nbb2p")
+decor_shape_1 = ExtResource("10_fehbg")
+decor_shape_2 = ExtResource("11_a48dr")
+decor_shape_3 = ExtResource("12_jkj3f")
 
 [node name="PlayAgainButton" type="TextureButton" parent="." unique_id=591956495]
 layout_mode = 0

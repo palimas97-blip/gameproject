@@ -10,6 +10,11 @@ extends Control
 @export var poison_shape: Texture2D
 @export var fire_shape: Texture2D
 
+#decorative shapes
+@export var decor_shape_1: Texture2D
+@export var decor_shape_2: Texture2D
+@export var decor_shape_3: Texture2D
+
 var large_shapes_count = 0
 var medium_shapes_count = 0
 
@@ -82,7 +87,32 @@ func _ready() -> void:
 		
 		add_child(shape)
 		
+	var decorative_shapes: Array[Texture2D] = [
+		decor_shape_1,
+		decor_shape_2,
+		decor_shape_3
+	]
+	
+	for i in range(12):
+		var shape= TextureRect.new()
+		shape.texture= decorative_shapes.pick_random()
+		shape.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		shape.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	
+		var decor_size = randf_range(50.0, 75.0)
+		shape.size = Vector2(decor_size, decor_size)
+		shape.pivot_offset = shape.size / 2
+		shape.rotation = deg_to_rad((randf_range(0, 360)))
+			
+		shape.position= Vector2(
+			randf_range(0, size.x - shape.size.x),
+			randf_range(0, size.y - shape.size.y)	
+		)
+		
+		add_child(shape)
+		
 	return
+	
 		
 		
 	#fire
