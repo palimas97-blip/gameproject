@@ -10,9 +10,42 @@ extends Control
 @export var poison_shape: Texture2D
 @export var fire_shape: Texture2D
 
+var large_shapes_count = 0
+var medium_shapes_count = 0
+
+const MAX_LARGE_SHAPES = 4
+const MAX_MEDIUM_SHAPES =3
+const DAMAGE_WEIGHT = 3
+const COLLECTIBLE_WEIGHT = 1
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	var available_shapes: Array[Texture2D] = []
+	for i in range(GameManager.fire_damage_taken * DAMAGE_WEIGHT):
+		available_shapes.append(fire_shape)
+		
+	for i in range(GameManager.poison_damage_taken * DAMAGE_WEIGHT):
+		available_shapes.append(poison_shape)
+		
+	for i in range(GameManager.damage_taken * DAMAGE_WEIGHT):
+		available_shapes.append(spike_shape)
+		
+	for i in range(GameManager.potions_collected * COLLECTIBLE_WEIGHT):
+		available_shapes.append(potion_shape)
+	
+	for i in range(GameManager.mirrors_collected * COLLECTIBLE_WEIGHT):
+		available_shapes.append(mirror_shape)
+		
+	for i in range(GameManager.flies_collected * COLLECTIBLE_WEIGHT):
+		available_shapes.append(fly_shape)
+		
+	available_shapes.shuffle()
+	var selected_shapes: Array[Texture2D] = []
+	for i in range(min(7, available_shapes.size())):
+		selected_shapes.append((available_shapes[i]))
+	
+		
+		
 	#fire
 	for i in range(GameManager.fire_damage_taken):
 		var fire_sprite = TextureRect.new()
@@ -24,12 +57,13 @@ func _ready() -> void:
 		var random_size: float
 		
 		#layers
-		if random_layer < 0.1:
+		#first layer
+		if random_layer < 0.7:
 			random_size = randf_range(100.0, 140.0)
 			fire_sprite.z_index = 0
 			
-			
-		elif random_layer <0.7:
+		#second layber
+		elif random_layer <0.4:
 			random_size = randf_range(45.0, 75.0)
 			fire_sprite.z_index = 1
 			
@@ -65,7 +99,7 @@ func _ready() -> void:
 			poison_sprite.z_index = 0
 			
 			
-		elif random_layer <0.7:
+		elif random_layer <0.3:
 			random_size = randf_range(45.0, 75.0)
 			poison_sprite.z_index = 1
 			
@@ -96,12 +130,12 @@ func _ready() -> void:
 		var random_size: float
 		
 		#layers
-		if random_layer < 0.1:
+		if random_layer < 0.7:
 			random_size = randf_range(100.0, 140.0)
 			spike_sprite.z_index = 0
 			
 			
-		elif random_layer <0.7:
+		elif random_layer <0.4:
 			random_size = randf_range(45.0, 75.0)
 			spike_sprite.z_index = 1
 			
@@ -137,7 +171,7 @@ func _ready() -> void:
 			potions_collected.z_index = 0
 			
 			
-		elif random_layer <0.7:
+		elif random_layer <0.4:
 			random_size = randf_range(45.0, 75.0)
 			potions_collected.z_index = 1
 			
@@ -171,7 +205,7 @@ func _ready() -> void:
 			mirror_sprite.z_index = 0
 			
 			
-		elif random_layer <0.7:
+		elif random_layer <0.4:
 			random_size = randf_range(45.0, 75.0)
 			mirror_sprite.z_index = 1
 			
@@ -206,7 +240,7 @@ func _ready() -> void:
 			fly_sprite.z_index = 0
 			
 			
-		elif random_layer <0.7:
+		elif random_layer < 0.2:
 			random_size = randf_range(45.0, 75.0)
 			fly_sprite.z_index = 1
 			
