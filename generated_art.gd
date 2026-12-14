@@ -43,7 +43,26 @@ func _ready() -> void:
 	var selected_shapes: Array[Texture2D] = []
 	for i in range(min(7, available_shapes.size())):
 		selected_shapes.append((available_shapes[i]))
-	
+		
+	#large shapes
+	for i in range(min(4, selected_shapes.size())):
+		var shape = TextureRect.new()
+		shape.texture = selected_shapes[i]
+		shape.expand_mode= TextureRect.EXPAND_IGNORE_SIZE
+		shape.stretch_mode= TextureRect.STRETCH_KEEP_CENTERED
+		
+		var random_size = randf_range(55.0, 85.0)
+		shape.size = Vector2(random_size, random_size)
+		shape.pivot_offset = shape.size / 2
+		shape.rotation = deg_to_rad((randf_range(0, 360)))
+		
+		shape.position= Vector2(
+			randf_range(0, size.x - shape.size.x),
+			randf_range(0, size.y - shape.size.y)	
+		)
+		
+		add_child(shape)
+	return
 		
 		
 	#fire
